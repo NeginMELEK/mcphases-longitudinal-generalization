@@ -1,0 +1,5 @@
+﻿round,method,participants,participants_with_usable_states,observed_onset_bounded_intervals,intervals_with_every_day_state_observed,intervals_outside_15_60_days_flag_only,uncertain_bleeding_entries_without_previous_day,note
+R1,diary_bleeding_above_spotting,42,42,68,27,12,71,Descriptive interval counts; not verified true or ovulatory cycle counts.
+R2,diary_bleeding_above_spotting,20,0,0,0,0,0,Descriptive interval counts; not verified true or ovulatory cycle counts.
+R1,phase_label_proxy,42,42,76,76,2,11,Descriptive interval counts; not verified true or ovulatory cycle counts.
+R2,phase_label_proxy,20,20,38,35,0,7,Descriptive interval counts; not verified true or ovulatory cycle counts.

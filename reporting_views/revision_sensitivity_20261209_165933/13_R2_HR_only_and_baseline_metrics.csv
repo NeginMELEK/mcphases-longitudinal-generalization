@@ -1,0 +1,121 @@
+stage,experiment,target,estimator,metric,value,CI_level,CI_low,CI_high,valid_bootstrap_draws,participants,days,analysis_role,reporting_status
+R2_frozen_test,temporal,LH,HR_only_Ridge,PB_MAE,4.619176458,0.95,3.920806311,5.360410996,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,HR_only_Ridge,PB_RMSE,9.121023521,0.95,7.857320156,10.28950927,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,HR_only_Ridge,PB_log1p_MAE,0.5356711032,0.95,0.468440935,0.6053525818,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,HR_only_Ridge,PB_signed_bias,-4.036909568,0.95,-4.7961472,-3.299748265,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,HR_only_Ridge,calibration_intercept,-4.810014832,0.95,-30.21293256,12.64532166,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,HR_only_Ridge,calibration_slope,3.184345488,0.95,-1.158303801,9.525108606,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,HR_only_Ridge,mean_within_participant_Spearman,0.1291302552,0.95,0.04964622085,0.2088595332,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,HR_only_Ridge,Spearman_included_participants,20,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,HR_only_Ridge,Spearman_excluded_participants,0,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,HR_only_Ridge,median_within_participant_Spearman,0.1454176067,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,constant_median,PB_MAE,4.913902167,0.95,4.202899333,5.666143506,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,constant_median,PB_RMSE,9.336285659,0.95,8.070796414,10.51232913,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,constant_median,PB_log1p_MAE,0.59653315,0.95,0.5261028672,0.668599492,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,constant_median,PB_signed_bias,-4.487058433,0.95,-5.248441162,-3.748547251,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,constant_median,calibration_intercept,,0.95,,,0,20,1677,posthoc_descriptive,undefined: globally constant Round 2 predictions
+R2_frozen_test,temporal,LH,constant_median,calibration_slope,,0.95,,,0,20,1677,posthoc_descriptive,undefined: globally constant Round 2 predictions
+R2_frozen_test,temporal,LH,constant_median,mean_within_participant_Spearman,,0.95,,,0,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,constant_median,Spearman_included_participants,0,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,constant_median,Spearman_excluded_participants,20,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,constant_median,median_within_participant_Spearman,,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,intercept_only_log,PB_MAE,4.649011079,0.95,3.956604872,5.391976761,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,intercept_only_log,PB_RMSE,9.144129274,0.95,7.876494205,10.31604354,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,intercept_only_log,PB_log1p_MAE,0.54134316,0.95,0.4736001887,0.6115418862,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,intercept_only_log,PB_signed_bias,-4.072169404,0.95,-4.833552133,-3.333658222,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,intercept_only_log,calibration_intercept,,0.95,,,0,20,1677,posthoc_descriptive,undefined: globally constant Round 2 predictions
+R2_frozen_test,temporal,LH,intercept_only_log,calibration_slope,,0.95,,,0,20,1677,posthoc_descriptive,undefined: globally constant Round 2 predictions
+R2_frozen_test,temporal,LH,intercept_only_log,mean_within_participant_Spearman,,0.95,,,0,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,intercept_only_log,Spearman_included_participants,0,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,intercept_only_log,Spearman_excluded_participants,20,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,LH,intercept_only_log,median_within_participant_Spearman,,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,HR_only_Ridge,PB_MAE,48.27528676,0.95,37.94669106,65.32963987,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,HR_only_Ridge,PB_RMSE,78.46223615,0.95,50.54023147,111.171967,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,HR_only_Ridge,PB_log1p_MAE,0.4342776403,0.95,0.385010601,0.4995149309,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,HR_only_Ridge,PB_signed_bias,-6.217553066,0.95,-30.80399337,11.55013525,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,HR_only_Ridge,calibration_intercept,-79.16106489,0.95,-409.179863,213.7434834,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,HR_only_Ridge,calibration_slope,1.812997362,0.95,-0.8523561765,5.005744359,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,HR_only_Ridge,mean_within_participant_Spearman,0.195321258,0.95,0.1134572934,0.2773803233,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,HR_only_Ridge,Spearman_included_participants,20,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,HR_only_Ridge,Spearman_excluded_participants,0,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,HR_only_Ridge,median_within_participant_Spearman,0.211520367,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,constant_median,PB_MAE,49.05621805,0.95,39.05878696,65.5522093,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,constant_median,PB_RMSE,78.48647894,0.95,51.36949787,110.7105526,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,constant_median,PB_log1p_MAE,0.4416822238,0.95,0.3930202718,0.5043587242,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,constant_median,PB_signed_bias,-4.034644033,0.95,-28.5126034,13.72433834,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,constant_median,calibration_intercept,,0.95,,,0,20,1677,posthoc_descriptive,undefined: globally constant Round 2 predictions
+R2_frozen_test,temporal,E3G,constant_median,calibration_slope,,0.95,,,0,20,1677,posthoc_descriptive,undefined: globally constant Round 2 predictions
+R2_frozen_test,temporal,E3G,constant_median,mean_within_participant_Spearman,,0.95,,,0,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,constant_median,Spearman_included_participants,0,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,constant_median,Spearman_excluded_participants,20,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,constant_median,median_within_participant_Spearman,,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,intercept_only_log,PB_MAE,48.52038711,0.95,38.19023622,65.49052262,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,intercept_only_log,PB_RMSE,78.64407286,0.95,50.84568903,111.297286,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,intercept_only_log,PB_log1p_MAE,0.4366760035,0.95,0.3879674651,0.5010667157,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,intercept_only_log,PB_signed_bias,-6.406338437,0.95,-30.8842978,11.35264393,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,intercept_only_log,calibration_intercept,,0.95,,,0,20,1677,posthoc_descriptive,undefined: globally constant Round 2 predictions
+R2_frozen_test,temporal,E3G,intercept_only_log,calibration_slope,,0.95,,,0,20,1677,posthoc_descriptive,undefined: globally constant Round 2 predictions
+R2_frozen_test,temporal,E3G,intercept_only_log,mean_within_participant_Spearman,,0.95,,,0,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,intercept_only_log,Spearman_included_participants,0,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,intercept_only_log,Spearman_excluded_participants,20,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,temporal,E3G,intercept_only_log,median_within_participant_Spearman,,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,HR_only_Ridge,PB_MAE,4.721782248,0.95,4.021167518,5.468815155,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,HR_only_Ridge,PB_RMSE,9.199156876,0.95,7.935825252,10.37077281,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,HR_only_Ridge,PB_log1p_MAE,0.5561177067,0.95,0.4870662382,0.6267486591,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,HR_only_Ridge,PB_signed_bias,-4.197882479,0.95,-4.961499458,-3.462256267,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,HR_only_Ridge,calibration_intercept,-1.959520166,0.95,-35.41124708,26.08270209,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,HR_only_Ridge,calibration_slope,2.583215241,0.95,-4.65279213,11.22526719,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,HR_only_Ridge,mean_within_participant_Spearman,0.04230163967,0.95,-0.02056000467,0.1064207916,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,HR_only_Ridge,Spearman_included_participants,20,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,HR_only_Ridge,Spearman_excluded_participants,0,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,HR_only_Ridge,median_within_participant_Spearman,-0.002114380859,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,constant_median,PB_MAE,5.055365745,0.95,4.335477993,5.809299241,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,constant_median,PB_RMSE,9.434036956,0.95,8.171829305,10.61069173,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,constant_median,PB_log1p_MAE,0.6279802522,0.95,0.557185709,0.7002695333,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,constant_median,PB_signed_bias,-4.687058433,0.95,-5.448441162,-3.948547251,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,constant_median,calibration_intercept,,0.95,,,0,20,1677,posthoc_descriptive,undefined: globally constant Round 2 predictions
+R2_frozen_test,independent,LH,constant_median,calibration_slope,,0.95,,,0,20,1677,posthoc_descriptive,undefined: globally constant Round 2 predictions
+R2_frozen_test,independent,LH,constant_median,mean_within_participant_Spearman,,0.95,,,0,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,constant_median,Spearman_included_participants,0,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,constant_median,Spearman_excluded_participants,20,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,constant_median,median_within_participant_Spearman,,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,intercept_only_log,PB_MAE,4.731335562,0.95,4.031306498,5.478996677,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,intercept_only_log,PB_RMSE,9.205252329,0.95,7.939033897,10.37855162,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,intercept_only_log,PB_log1p_MAE,0.5579867158,0.95,0.4890061311,0.6285252004,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,intercept_only_log,PB_signed_bias,-4.207628063,0.95,-4.969010791,-3.469116881,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,intercept_only_log,calibration_intercept,,0.95,,,0,20,1677,posthoc_descriptive,undefined: globally constant Round 2 predictions
+R2_frozen_test,independent,LH,intercept_only_log,calibration_slope,,0.95,,,0,20,1677,posthoc_descriptive,undefined: globally constant Round 2 predictions
+R2_frozen_test,independent,LH,intercept_only_log,mean_within_participant_Spearman,,0.95,,,0,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,intercept_only_log,Spearman_included_participants,0,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,intercept_only_log,Spearman_excluded_participants,20,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,LH,intercept_only_log,median_within_participant_Spearman,,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,HR_only_Ridge,PB_MAE,57.09581291,0.95,45.9891982,73.62224778,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,HR_only_Ridge,PB_RMSE,82.65923963,0.95,58.37352261,113.0638756,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,HR_only_Ridge,PB_log1p_MAE,0.5035765244,0.95,0.4359480963,0.580514559,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,HR_only_Ridge,PB_signed_bias,13.77443468,0.95,-13.26128589,33.8373339,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,HR_only_Ridge,calibration_intercept,141.688524,0.95,6.800484795,324.7085559,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,HR_only_Ridge,calibration_slope,-0.2436133459,0.95,-1.560894918,0.7891478966,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,HR_only_Ridge,mean_within_participant_Spearman,0.157717682,0.95,0.06922440251,0.2481876795,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,HR_only_Ridge,Spearman_included_participants,20,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,HR_only_Ridge,Spearman_excluded_participants,0,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,HR_only_Ridge,median_within_participant_Spearman,0.1719122527,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,constant_median,PB_MAE,52.68551024,0.95,43.87250893,67.48830343,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,constant_median,PB_RMSE,78.73741527,0.95,55.17637969,108.2069512,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,constant_median,PB_log1p_MAE,0.4734460436,0.95,0.4224831745,0.5328023624,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,constant_median,PB_signed_bias,7.465355967,0.95,-17.0126034,25.22433834,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,constant_median,calibration_intercept,,0.95,,,0,20,1677,posthoc_descriptive,undefined: globally constant Round 2 predictions
+R2_frozen_test,independent,E3G,constant_median,calibration_slope,,0.95,,,0,20,1677,posthoc_descriptive,undefined: globally constant Round 2 predictions
+R2_frozen_test,independent,E3G,constant_median,mean_within_participant_Spearman,,0.95,,,0,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,constant_median,Spearman_included_participants,0,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,constant_median,Spearman_excluded_participants,20,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,constant_median,median_within_participant_Spearman,,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,intercept_only_log,PB_MAE,53.08405461,0.95,44.36579553,67.74065696,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,intercept_only_log,PB_RMSE,78.84295602,0.95,55.62365593,108.0447401,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,intercept_only_log,PB_log1p_MAE,0.4767611026,0.95,0.4253348462,0.5357411011,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,intercept_only_log,PB_signed_bias,8.506626275,0.95,-15.97133309,26.26560864,10000,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,intercept_only_log,calibration_intercept,,0.95,,,0,20,1677,posthoc_descriptive,undefined: globally constant Round 2 predictions
+R2_frozen_test,independent,E3G,intercept_only_log,calibration_slope,,0.95,,,0,20,1677,posthoc_descriptive,undefined: globally constant Round 2 predictions
+R2_frozen_test,independent,E3G,intercept_only_log,mean_within_participant_Spearman,,0.95,,,0,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,intercept_only_log,Spearman_included_participants,0,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,intercept_only_log,Spearman_excluded_participants,20,,,,,20,1677,posthoc_descriptive,retained
+R2_frozen_test,independent,E3G,intercept_only_log,median_within_participant_Spearman,,,,,,20,1677,posthoc_descriptive,retained

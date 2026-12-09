@@ -1,0 +1,13 @@
+﻿round,method,measure,n,min,p25,median,p75,max
+R1,diary_bleeding_above_spotting,bounded_intervals_per_participant,42,0.00000,1.00000,1.50000,2.00000,6.00000
+R1,diary_bleeding_above_spotting,fully_observed_intervals_per_participant,42,0.00000,0.00000,0.00000,1.00000,4.00000
+R1,diary_bleeding_above_spotting,bounded_interval_length_days,68,3.00000,24.50000,29.00000,33.25000,62.00000
+R2,diary_bleeding_above_spotting,bounded_intervals_per_participant,20,0.00000,0.00000,0.00000,0.00000,0.00000
+R2,diary_bleeding_above_spotting,fully_observed_intervals_per_participant,20,0.00000,0.00000,0.00000,0.00000,0.00000
+R2,diary_bleeding_above_spotting,bounded_interval_length_days,0,,,,,
+R1,phase_label_proxy,bounded_intervals_per_participant,42,0.00000,1.25000,2.00000,2.00000,4.00000
+R1,phase_label_proxy,fully_observed_intervals_per_participant,42,0.00000,1.25000,2.00000,2.00000,4.00000
+R1,phase_label_proxy,bounded_interval_length_days,76,11.00000,27.00000,29.00000,33.00000,42.00000
+R2,phase_label_proxy,bounded_intervals_per_participant,20,0.00000,1.75000,2.00000,2.25000,4.00000
+R2,phase_label_proxy,fully_observed_intervals_per_participant,20,0.00000,1.00000,2.00000,2.00000,4.00000
+R2,phase_label_proxy,bounded_interval_length_days,38,19.00000,27.00000,30.00000,32.00000,36.00000

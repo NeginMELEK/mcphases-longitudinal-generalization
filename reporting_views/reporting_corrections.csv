@@ -1,0 +1,9 @@
+source,source_csv_line,experiment,target,estimator,variant,metric,previous_value,previous_CI_low,previous_CI_high,previous_valid_bootstrap_draws,corrected_value,corrected_CI_low,corrected_CI_high,corrected_valid_bootstrap_draws,reason
+frozen_analysis_20261008_192018/08_secondary_metrics.csv,186,temporal,E3G,ridge,missingness_only,calibration_intercept,,-312.9289168,116.4968363,79,,,,0,undefined: globally constant Round 2 predictions
+frozen_analysis_20261008_192018/08_secondary_metrics.csv,187,temporal,E3G,ridge,missingness_only,calibration_slope,,0,4.05,79,,,,0,undefined: globally constant Round 2 predictions
+frozen_analysis_20261008_192018/08_secondary_metrics.csv,226,independent,E3G,ridge,missingness_only,calibration_intercept,,-139.1163174,466.4289989,8849,,,,0,undefined: globally constant Round 2 predictions
+frozen_analysis_20261008_192018/08_secondary_metrics.csv,227,independent,E3G,ridge,missingness_only,calibration_slope,,-3,2,8849,,,,0,undefined: globally constant Round 2 predictions
+revision_sensitivity_20261209_165933/13_R2_HR_only_and_baseline_metrics.csv,56,temporal,E3G,intercept_only_log,,calibration_intercept,,-312.9289168,116.4968363,79,,,,0,undefined: globally constant Round 2 predictions
+revision_sensitivity_20261209_165933/13_R2_HR_only_and_baseline_metrics.csv,57,temporal,E3G,intercept_only_log,,calibration_slope,,0,4.05,79,,,,0,undefined: globally constant Round 2 predictions
+revision_sensitivity_20261209_165933/13_R2_HR_only_and_baseline_metrics.csv,116,independent,E3G,intercept_only_log,,calibration_intercept,,-139.1163174,466.4289989,8849,,,,0,undefined: globally constant Round 2 predictions
+revision_sensitivity_20261209_165933/13_R2_HR_only_and_baseline_metrics.csv,117,independent,E3G,intercept_only_log,,calibration_slope,,-3,2,8849,,,,0,undefined: globally constant Round 2 predictions

@@ -8,9 +8,9 @@ Manuscript authors: **Negin MELEK** and **Mesut MELEK**, Gümüşhane University
 
 This retrospective secondary analysis evaluates a fixed prediction pipeline developed on mcPHASES Round 1 (2022) and applied unchanged to Round 2 (2024). It does not assume that a useful wearable–hormone relationship was established in Round 1 and subsequently lost over time.
 
-The original confirmatory targets are urinary LH (mIU/mL) and E3G (ng/mL). The primary wearable core consists of heart-rate median, heart-rate IQR, and retained-step sums from completed days d−7 through d−1. The original frozen Ridge analysis, eligibility, co-primary criterion, and results are unchanged. Resting heart rate and sleep are excluded from the core; computed temperature, HRV, and respiration are prespecified secondary extensions. No same-day wearable information or hormone-derived predictors enter these wearable models.
+The original primary targets are urinary LH (mIU/mL) and E3G (ng/mL). The primary wearable core consists of heart-rate median, heart-rate IQR, and retained-step sums from completed days d−7 through d−1. The original frozen Ridge analysis, eligibility, co-primary criterion, and results are unchanged. No externally registered or independently public time-stamped protocol is available. The revised manuscript therefore uses "original frozen primary analysis"; the historical `confirmatory` labels in scripts and archived filenames identify the original analysis sequence and are retained for provenance. Resting heart rate and sleep are excluded from the core; computed temperature, HRV, and respiration are originally planned secondary extensions. No same-day wearable information or hormone-derived predictors enter these wearable models.
 
-The temporal experiment evaluates returning participants across periods. The prespecified participant-independent experiment trains on 22 Round-1-only participants and tests on 20 returning Round 2 participants. In the temporal training data, 41 of 42 released Round 1 participants are eligible, including 19 of the 20 eventual test participants.
+The temporal experiment evaluates returning participants across periods. The originally planned participant-independent experiment trains on 22 Round-1-only participants and tests on 20 returning Round 2 participants. In the temporal training data, 41 of 42 released Round 1 participants are eligible, including 19 of the 20 eventual test participants.
 
 The joint LH/E3G co-primary criterion was not met. The original temporal LH model was close to the feature-free log-scale intercept comparator, and within-participant tracking was weak. A reviewer-motivated, post hoc HR-only sensitivity reduced E3G point error, but all four HR-only comparisons with the corresponding log-scale intercept had descriptive 95% intervals including zero. These results do not establish biological signal decay, clinical hormone monitoring, or ovulation forecasting. Cross-period physiology, adherence, sensor processing, and hormone-assay differences cannot be separated here.
 
@@ -18,17 +18,17 @@ The joint LH/E3G co-primary criterion was not met. The original temporal LH mode
 
 | Script | Role |
 | --- | --- |
-| `mcphases_frozen_analysis.py` | Original frozen confirmatory Ridge analysis, prespecified participant-independent experiment, and prespecified secondary analyses. Preserved byte-for-byte. |
+| `mcphases_frozen_analysis.py` | Original frozen primary Ridge analysis, originally planned participant-independent experiment, and originally planned secondary analyses. Preserved byte-for-byte. |
 | `mcphases_posthoc_robustness_checked.py` | Previously completed post hoc Elastic Net, RBF-SVR, and random forest analyses on the unchanged HR+steps core. Preserved byte-for-byte. |
 | `mcphases_revision_sensitivity.py` | Reviewer-motivated post hoc HR-only Ridge sensitivity, original Round 1 development-score comparisons, and aggregate hormone distributions. |
 
-The added sensitivity script imports the exact original module. Its HR-only models retain all original HR+steps seven-prior-day eligibility requirements; dropping step-derived predictor columns does not add participants or days. Training-fold imputation, participant-weighted scaling and fitting, grouped folds, lagging, log1p targets, inverse transformation, zero truncation, baseline construction, and participant bootstrap logic reuse the original implementation. All four new pipelines are fitted and frozen before their additional Round 2 scoring. The original Round 2 findings were already known when this post hoc sensitivity was planned; it is not a fresh confirmatory test.
+The added sensitivity script imports the exact original module. Its HR-only models retain all original HR+steps seven-prior-day eligibility requirements; dropping step-derived predictor columns does not add participants or days. Training-fold imputation, participant-weighted scaling and fitting, grouped folds, lagging, log1p targets, inverse transformation, zero truncation, baseline construction, and participant bootstrap logic reuse the original implementation. All four new pipelines are fitted and frozen before their additional Round 2 scoring. The original Round 2 findings were already known when this post hoc sensitivity was planned; it is not a fresh primary test.
 
 ## Completed aggregate results
 
 The `results/` directories contain the completed CSV and JSON outputs, including run manifests, model settings, convergence diagnostics, counts, and file fingerprints:
 
-- `frozen_analysis_20261008_192018/`: original confirmatory and prespecified-secondary results.
+- `frozen_analysis_20261008_192018/`: original primary and originally planned-secondary results.
 - `robustness_analysis_20261009_122457/`: completed alternative-regressor analyses.
 - `revision_sensitivity_20261209_165933/`: completed reviewer-motivated HR-only analysis and Round 1 diagnostics.
 - `execution_check_20261008_162102/`: aggregate pre-model execution-audit outputs.
@@ -46,6 +46,24 @@ Important result files include:
 - Sensitivity `16_R2_compact_comparison.csv`: both experiments, both targets, and all four relevant original/new specifications.
 
 Round 1 OOF scores also selected hyperparameters; they are development diagnostics, not nested or unbiased estimates of internal performance. New intervals are descriptive 95% participant bootstrap intervals conditional on fitted pipelines. Original Ridge-versus-intercept paired intervals are retained, but paired Ridge-versus-alternative-regressor and Ridge-versus-HR-only intervals cannot be reconstructed from the saved aggregates. Marginal performance intervals must not be subtracted to manufacture paired differences.
+
+## Aggregate reporting correction (9 December 2026)
+
+Use `reporting_views/` when inspecting calibration of constant Round 2 comparators. In two completed aggregate metric files, numerical cancellation in the raw-moment variance calculation produced finite bootstrap calibration intervals for the globally constant E3G log-intercept comparator, despite undefined point calibration. Both calibration coefficients are unidentified for constant predictions. Four affected rows appear in the original secondary file and are repeated in the later sensitivity file (eight exported rows in total).
+
+The separate reporting views mark the point and interval cells undefined and set valid calibration draws to zero. `reporting_views/reporting_corrections.csv` records every affected row and its original values. **No MAE, RMSE, bias, correlation, baseline comparison, co-primary decision, model, or original archived file is changed.** Elastic Net LH calibration and correlations were already undefined in the completed robustness outputs. Round 1 pooled OOF fold-specific constants can differ across folds and are not masked by this rule.
+
+The following utility reads completed aggregate CSVs only; it does not access raw data, import estimators, fit or score a model, or recompute a bootstrap:
+
+```powershell
+python .\scripts\build_reporting_views.py --output ".\reporting_views_reproduced_NEW"
+```
+
+The original analysis scripts are preserved byte-for-byte. Reproducing their historical outputs can reproduce this calibration reporting artifact; apply the separate view utility rather than editing the originals.
+
+## Descriptive cycle-proxy coverage
+
+`results/gate2_audit_20261008_102953/` contains three retained aggregate cycle-proxy audit CSVs, not a new analysis. They describe the released cohorts before core eligibility. Phase-label onset-bounded interval proxies total 76 in Round 1 and 38 in Round 2; these are **not verified ovulatory cycles or LH-surge counts**. Round 2 has no usable bleeding-diary states for this audit method. Hormone-associated phase labels were used only for aggregate description, never as predictors, model eligibility, or tuning inputs.
 
 ## Data access and privacy
 
@@ -77,7 +95,7 @@ The completed aggregate results can be inspected without training a model. With 
 python .\mcphases_revision_sensitivity.py --data "D:\New paper\mcphases" --frozen ".\results\frozen_analysis_20261008_192018"
 ```
 
-This runs the four **new HR-only** models and uses the original Ridge results read-only; it does not refit the original confirmatory core. It first stops without fitting if the exact input fingerprints or eligibility counts differ:
+This runs the four **new HR-only** models and uses the original Ridge results read-only; it does not refit the original primary core. It first stops without fitting if the exact input fingerprints or eligibility counts differ:
 
 | Target | Temporal Round 1 | Round-1-only training | Round 2 test |
 | --- | --- | --- | --- |

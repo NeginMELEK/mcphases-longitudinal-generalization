@@ -1,0 +1,26 @@
+{
+  "purpose": "aggregate reporting correction only",
+  "models_run": false,
+  "raw_data_accessed": false,
+  "resampling_performed": false,
+  "original_files_modified": false,
+  "affected_calibration_rows": 8,
+  "rule": "undefined: globally constant Round 2 predictions",
+  "scope": "Round 2 calibration only; Round 1 OOF fold-constant metrics are retained",
+  "explanation": "Raw-moment variance cancellation gave finite bootstrap calibration statistics for constant predictions. Such regressions are unidentified; mask those reporting cells, without changing MAE, comparisons, predictions or original archives.",
+  "sources": [
+    {
+      "source": "frozen_analysis_20261008_192018/08_secondary_metrics.csv",
+      "source_sha256": "1d1dfa3840741087b5d44bcf8b33eaf7562fd145034b17f46342938556188aea",
+      "view_sha256": "f9346318786c2088fee938183d38ee4fd083c7d5ee837d1e05e3aa53376c7940",
+      "rows": 560
+    },
+    {
+      "source": "revision_sensitivity_20261209_165933/13_R2_HR_only_and_baseline_metrics.csv",
+      "source_sha256": "460d50a8d7e2ab2380f0d7796a77b594c2e2fd88f4a8ece9c198ae5c41e16cae",
+      "view_sha256": "f8ce1637a7f633ef94e742a939079a9b55a0a6e00c9cb11aba592fd1c0e409cb",
+      "rows": 120
+    }
+  ],
+  "utility_sha256": "b98d41b75f356bc20ae10f513302d17ac9dc63428de2f0761ca491f381142edf"
+}

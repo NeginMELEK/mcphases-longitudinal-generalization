@@ -179,6 +179,21 @@
       "record_level": "aggregate"
     },
     {
+      "path": "results/gate2_audit_20261008_102953/10_cycle_counts.csv",
+      "rows": 4,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/gate2_audit_20261008_102953/11_cycle_distributions.csv",
+      "rows": 12,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/gate2_audit_20261008_102953/18_cycle_count_histograms.csv",
+      "rows": 32,
+      "record_level": "aggregate"
+    },
+    {
       "path": "results/revision_sensitivity_20261209_165933/00_input_file_fingerprints.csv",
       "rows": 3,
       "record_level": "aggregate"
@@ -348,5 +363,16 @@
       "rows": 13,
       "record_level": "aggregate"
     }
-  ]
+  ],
+  "real_data_models_trained_for_repository_update": false,
+  "last_revision": "2026-12-09; reporting-only final delta audit",
+  "reporting_correction": {
+    "original_files_modified": false,
+    "new_model_runs": 0,
+    "affected_export_rows": 8,
+    "unique_statistics": 4,
+    "source": "reporting_views/reporting_corrections.csv",
+    "original_primary_metrics_unchanged": true
+  },
+  "protocol_registration": "No externally registered or independently public time-stamped protocol supplied; historical archive labels retained."
 }
