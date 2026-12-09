@@ -1,0 +1,13 @@
+extension,target,round,core_eligible_days,days_with_any_extension_history,days_with_complete_extension_history,mean_observed_history_days
+temperature,LH,R1,2981,2973,2062,6.445152633
+temperature,LH,R2,1677,1677,1396,6.77340489
+temperature,E3G,R1,2980,2972,2061,6.444966443
+temperature,E3G,R2,1677,1677,1396,6.77340489
+HRV,LH,R1,2981,2573,2009,5.717544448
+HRV,LH,R2,1677,1677,1677,7
+HRV,E3G,R1,2980,2572,2008,5.717114094
+HRV,E3G,R2,1677,1677,1677,7
+respiration,LH,R1,2981,2568,1786,5.579335793
+respiration,LH,R2,1677,1677,1318,6.68157424
+respiration,E3G,R1,2980,2567,1785,5.57885906
+respiration,E3G,R2,1677,1677,1318,6.68157424

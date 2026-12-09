@@ -1,0 +1,5 @@
+target,column,documented_unit,unit_basis,round,source_rows,participants,missing_rows,missing_pct,nonnumeric_rows,nonfinite_rows,negative_rows,censored_text_rows,valid_rows,zero_rows,mean,std,distribution_status,min,p01,p05,p25,median,p75,p95,p99,max
+LH,lh,mIU/mL,Authors published code; local unit metadata must be reconciled,R1,3698,42,223,6.03029,0,0,0,0,3475,3,5.3358,6.88444,AGGREGATE,0,1,1,2.5,3.6,5.5,14.1,40.46,97
+LH,lh,mIU/mL,Authors published code; local unit metadata must be reconciled,R2,1961,20,97,4.94646,0,0,0,0,1864,0,8.19093,9.19749,AGGREGATE,1,1,1.4,4.3,6,8.8,20.3,51.096,185.6
+E3G,estrogen,ng/mL,Authors published code; local unit metadata must be reconciled,R1,3698,42,224,6.05733,0,0,0,0,3474,3,138.674,111.994,AGGREGATE,0,12.919,28.8,67.325,108.45,174.475,361.775,640,640
+E3G,estrogen,ng/mL,Authors published code; local unit metadata must be reconciled,R2,1961,20,97,4.94646,0,0,0,0,1864,0,110.935,76.4176,AGGREGATE,10,25.678,40.1,66.3,91.2,131.65,240.51,430.663,640

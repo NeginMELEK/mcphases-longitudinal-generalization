@@ -1,0 +1,15 @@
+modality,round,day_field,event_keys_with_unverified_clock_or_interval,retained_measurement_days,participants,target_days_union,coavailable_same_day,coavailable_previous_day,coavailable_next_day,interpretation,exact_specimen_day_verified,source_timezone_verified
+resting_heart_rate,R1,day_in_study,0,2916,42,3475,2813,2798,2779,Offsets are structural overlap only; do not select alignment by maximal overlap,False,False
+resting_heart_rate,R2,day_in_study,0,0,0,1864,0,0,0,Offsets are structural overlap only; do not select alignment by maximal overlap,False,False
+HRV,R1,day_in_study,0,2876,40,3475,2750,2723,2750,Offsets are structural overlap only; do not select alignment by maximal overlap,False,False
+HRV,R2,day_in_study,0,1961,20,1864,1864,1838,1850,Offsets are structural overlap only; do not select alignment by maximal overlap,False,False
+respiration,R1,day_in_study,0,2807,40,3475,2686,2659,2691,Offsets are structural overlap only; do not select alignment by maximal overlap,False,False
+respiration,R2,day_in_study,0,1851,20,1864,1777,1747,1766,Offsets are structural overlap only; do not select alignment by maximal overlap,False,False
+sleep,R1,sleep_end_day_in_study,0,3428,42,3475,3274,3248,3266,Offsets are structural overlap only; do not select alignment by maximal overlap,False,False
+sleep,R2,sleep_end_day_in_study,0,588,20,1864,548,537,537,Offsets are structural overlap only; do not select alignment by maximal overlap,False,False
+computed_temperature,R1,sleep_end_day_in_study,0,3258,42,3475,3115,3092,3109,Offsets are structural overlap only; do not select alignment by maximal overlap,False,False
+computed_temperature,R2,sleep_end_day_in_study,0,1869,20,1864,1790,1759,1797,Offsets are structural overlap only; do not select alignment by maximal overlap,False,False
+heart_rate,R1,day_in_study,0,3483,41,3475,3319,3294,3291,Offsets are structural overlap only; do not select alignment by maximal overlap,False,False
+heart_rate,R2,day_in_study,0,1960,20,1864,1863,1837,1850,Offsets are structural overlap only; do not select alignment by maximal overlap,False,False
+steps,R1,day_in_study,0,3573,42,3475,3405,3379,3377,Offsets are structural overlap only; do not select alignment by maximal overlap,False,False
+steps,R2,day_in_study,0,1961,20,1864,1864,1838,1850,Offsets are structural overlap only; do not select alignment by maximal overlap,False,False

@@ -1,0 +1,5 @@
+experiment,target,completed_core_PB_MAE,HR_only_PB_MAE,core_minus_HR_only_MAE,CI_status,interpretation
+temporal,LH,4.634409024,4.619176458,0.01523256636,UNAVAILABLE_original_core_row_predictions_not_retained,matched-row point change; do not infer significance
+temporal,E3G,54.75896751,48.27528676,6.483680747,UNAVAILABLE_original_core_row_predictions_not_retained,matched-row point change; do not infer significance
+independent,LH,4.671506982,4.721782248,-0.05027526563,UNAVAILABLE_original_core_row_predictions_not_retained,matched-row point change; do not infer significance
+independent,E3G,74.31437141,57.09581291,17.2185585,UNAVAILABLE_original_core_row_predictions_not_retained,matched-row point change; do not infer significance

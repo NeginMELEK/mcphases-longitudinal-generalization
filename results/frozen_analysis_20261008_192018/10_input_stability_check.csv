@@ -1,0 +1,7 @@
+table,unchanged_during_analysis
+hormones_and_selfreport,True
+heart_rate,True
+steps,True
+computed_temperature,True
+heart_rate_variability_details,True
+respiratory_rate_summary,True

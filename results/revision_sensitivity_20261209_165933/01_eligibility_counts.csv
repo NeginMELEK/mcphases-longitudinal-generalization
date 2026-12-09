@@ -1,0 +1,7 @@
+target,cohort,days,participants,expected_days,expected_participants,count_gate
+LH,R1_all,2981,41,2981,41,PASS
+LH,R2_all,1677,20,1677,20,PASS
+LH,R1_only,1451,22,1451,22,PASS
+E3G,R1_all,2980,41,2980,41,PASS
+E3G,R2_all,1677,20,1677,20,PASS
+E3G,R1_only,1451,22,1451,22,PASS

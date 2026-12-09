@@ -1,91 +1,103 @@
 # Longitudinal Generalization of Wearable-Based Menstrual Hormone Estimation Across a Two-Year Interval
 
-This repository contains the analysis code accompanying the study:
+Analysis code and aggregate results accompanying the revised manuscript.
 
-**Longitudinal Generalization of Wearable-Based Menstrual Hormone Estimation Across a Two-Year Interval**
+Manuscript authors: **Negin MELEK** and **Mesut MELEK**, Gümüşhane University, Türkiye.
 
-Author: **Negin MELEK**  
-Department of Electrical and Electronics Engineering, Faculty of Engineering and Natural Sciences, Gümüşhane University, Gümüşhane, Türkiye
+## Study and interpretation
 
-## Overview
+This retrospective secondary analysis evaluates a fixed prediction pipeline developed on mcPHASES Round 1 (2022) and applied unchanged to Round 2 (2024). It does not assume that a useful wearable–hormone relationship was established in Round 1 and subsequently lost over time.
 
-This study evaluates whether wearable-to-hormone relationships learned during the first mcPHASES monitoring period remain predictive approximately two years later.
+The original confirmatory targets are urinary LH (mIU/mL) and E3G (ng/mL). The primary wearable core consists of heart-rate median, heart-rate IQR, and retained-step sums from completed days d−7 through d−1. The original frozen Ridge analysis, eligibility, co-primary criterion, and results are unchanged. Resting heart rate and sleep are excluded from the core; computed temperature, HRV, and respiration are prespecified secondary extensions. No same-day wearable information or hormone-derived predictors enter these wearable models.
 
-The primary outcomes are urinary luteinizing hormone (LH) and estrone-3-glucuronide (E3G). The confirmatory analysis uses lagged heart-rate and step-count features derived exclusively from the seven completed days preceding each hormone measurement.
+The temporal experiment evaluates returning participants across periods. The prespecified participant-independent experiment trains on 22 Round-1-only participants and tests on 20 returning Round 2 participants. In the temporal training data, 41 of 42 released Round 1 participants are eligible, including 19 of the 20 eventual test participants.
 
-The repository includes the frozen confirmatory Ridge regression analysis and the post hoc robustness analyses using Elastic Net, RBF-SVR, and Random Forest.
+The joint LH/E3G co-primary criterion was not met. The original temporal LH model was close to the feature-free log-scale intercept comparator, and within-participant tracking was weak. A reviewer-motivated, post hoc HR-only sensitivity reduced E3G point error, but all four HR-only comparisons with the corresponding log-scale intercept had descriptive 95% intervals including zero. These results do not establish biological signal decay, clinical hormone monitoring, or ovulation forecasting. Cross-period physiology, adherence, sensor processing, and hormone-assay differences cannot be separated here.
 
-## Code
+## Analysis code
 
-- `mcphases_frozen_analysis.py`  
-  Frozen confirmatory analysis, including preprocessing, participant-grouped cross-validation, Ridge regression, participant-balanced evaluation, bootstrap confidence intervals, and prespecified secondary analyses.
+| Script | Role |
+| --- | --- |
+| `mcphases_frozen_analysis.py` | Original frozen confirmatory Ridge analysis, prespecified participant-independent experiment, and prespecified secondary analyses. Preserved byte-for-byte. |
+| `mcphases_posthoc_robustness_checked.py` | Previously completed post hoc Elastic Net, RBF-SVR, and random forest analyses on the unchanged HR+steps core. Preserved byte-for-byte. |
+| `mcphases_revision_sensitivity.py` | Reviewer-motivated post hoc HR-only Ridge sensitivity, original Round 1 development-score comparisons, and aggregate hormone distributions. |
 
-- `mcphases_posthoc_robustness_checked.py`  
-  Post hoc robustness analysis using Elastic Net, RBF-SVR, and Random Forest under the same eligibility rules, preprocessing principles, participant weighting, and Round 1 to Round 2 separation.
+The added sensitivity script imports the exact original module. Its HR-only models retain all original HR+steps seven-prior-day eligibility requirements; dropping step-derived predictor columns does not add participants or days. Training-fold imputation, participant-weighted scaling and fitting, grouped folds, lagging, log1p targets, inverse transformation, zero truncation, baseline construction, and participant bootstrap logic reuse the original implementation. All four new pipelines are fitted and frozen before their additional Round 2 scoring. The original Round 2 findings were already known when this post hoc sensitivity was planned; it is not a fresh confirmatory test.
 
-## Data availability
+## Completed aggregate results
 
-The study uses the **mcPHASES** dataset available through PhysioNet:
+The `results/` directories contain the completed CSV and JSON outputs, including run manifests, model settings, convergence diagnostics, counts, and file fingerprints:
 
-**mcPHASES: A Dataset of Physiological, Hormonal, and Self-Reported Events and Symptoms for Menstrual Health Tracking With Wearables, version 1.0.0**  
-DOI: `10.13026/zx6a-2c81`
+- `frozen_analysis_20261008_192018/`: original confirmatory and prespecified-secondary results.
+- `robustness_analysis_20261009_122457/`: completed alternative-regressor analyses.
+- `revision_sensitivity_20261209_165933/`: completed reviewer-motivated HR-only analysis and Round 1 diagnostics.
+- `execution_check_20261008_162102/`: aggregate pre-model execution-audit outputs.
 
-The mcPHASES dataset is restricted-access. Users must obtain access directly through PhysioNet and comply with the applicable data use agreement.
+These are the original completed output files, not results of a new model run performed for this repository update. The original module is also included in the frozen-results directory because the robustness script validates and imports that exact archived source.
 
-**No participant-level mcPHASES data are included or redistributed in this repository.**
+Important result files include:
 
-## Requirements
+- Frozen `06_confirmatory_baseline_comparisons.csv`: paired 97.5% co-primary intervals; `06_confirmatory_decision.json` retains `joint_primary_supported=false`.
+- Frozen `09_secondary_comparisons.csv`: original paired secondary comparisons, including Ridge versus the intercept-only log-scale specification historically labeled `missingness_only`.
+- Robustness `11_compact_comparison.csv`: baseline, original Ridge, and all three alternative regressors for both experiments and targets.
+- Sensitivity `05_R1_completed_core_reference.csv` and `06_R1_core_baseline_point_comparisons.csv`: original selected Round 1 grouped OOF scores and fold-training comparator point differences.
+- Sensitivity `14_R2_HR_only_comparisons.csv`: paired descriptive HR-only comparisons with median and log-intercept controls.
+- Sensitivity `15_R2_core_vs_HR_only_point_changes.csv`: matched-observation point differences against original Ridge; paired intervals are unavailable.
+- Sensitivity `16_R2_compact_comparison.csv`: both experiments, both targets, and all four relevant original/new specifications.
 
-Python 3.10 or later.
+Round 1 OOF scores also selected hyperparameters; they are development diagnostics, not nested or unbiased estimates of internal performance. New intervals are descriptive 95% participant bootstrap intervals conditional on fitted pipelines. Original Ridge-versus-intercept paired intervals are retained, but paired Ridge-versus-alternative-regressor and Ridge-versus-HR-only intervals cannot be reconstructed from the saved aggregates. Marginal performance intervals must not be subtracted to manufacture paired differences.
 
-Main dependencies:
+## Data access and privacy
 
-```text
-duckdb
-numpy
-pandas
-scipy
-scikit-learn
+The study uses **mcPHASES, version 1.0.0**, available through PhysioNet: https://doi.org/10.13026/zx6a-2c81.
+
+Raw participant-level data are restricted-access. Obtain authorized access directly through PhysioNet and comply with the applicable data use agreement. No raw participant-level data, participant identifiers, individual trajectories, observation-level predictions, or fitted models are redistributed here. The scripts analyze local copies and save aggregate outputs; they contain no participant-data upload step.
+
+The audit identified conflicts in 46.6% of Round 2 step timestamp keys, compared with none in Round 1. Conservative exclusions and complete seven-day history eligibility do not establish complete daily capture or minimum wear time. The HR-only sensitivity retains the same selected population and does not identify the cause of the period differences.
+
+## Environment
+
+Python 3.10 or later is required by the scripts. The completed analyses recorded **Python 3.12.3**, DuckDB **1.5.6**, NumPy **1.26.4**, pandas **2.2.2**, SciPy **1.13.1**, and scikit-learn **1.9.1**. Each original run manifest is the authoritative record of its runtime. `requirements-recorded.txt` lists these recorded dependency versions. They are reported as executed, not replaced with currently installed or latest versions.
+
+## Synthetic checks
+
+These commands use synthetic data and do not access restricted mcPHASES records:
+
+```powershell
+python .\mcphases_frozen_analysis.py --self-test
+python .\mcphases_posthoc_robustness_checked.py --self-test
+python .\mcphases_revision_sensitivity.py --self-test
 ```
 
-They can be installed with:
+## Local reproduction
 
-```bash
-pip install duckdb numpy pandas scipy scikit-learn
+The completed aggregate results can be inspected without training a model. With authorized local raw data, the added sensitivity can use the archived original results directly:
+
+```powershell
+python .\mcphases_revision_sensitivity.py --data "D:\New paper\mcphases" --frozen ".\results\frozen_analysis_20261008_192018"
 ```
 
-## Running the confirmatory analysis
+This runs the four **new HR-only** models and uses the original Ridge results read-only; it does not refit the original confirmatory core. It first stops without fitting if the exact input fingerprints or eligibility counts differ:
 
-```bash
-python mcphases_frozen_analysis.py --data "<PATH_TO_MCPHASES_DATA>"
+| Target | Temporal Round 1 | Round-1-only training | Round 2 test |
+| --- | --- | --- | --- |
+| LH | 2,981 days / 41 participants | 1,451 days / 22 participants | 1,677 days / 20 participants |
+| E3G | 2,980 days / 41 participants | 1,451 days / 22 participants | 1,677 days / 20 participants |
+
+For independent reproduction of the original analysis, use a new output directory and retain the completed reference directory unchanged:
+
+```powershell
+python .\mcphases_frozen_analysis.py --data "D:\New paper\mcphases" --out "D:\New paper\frozen_reproduction_NEW"
 ```
 
-The script creates a new analysis-output directory outside the restricted dataset directory.
+The previously completed alternative-regressor analysis can likewise be reproduced locally using the archived reference:
 
-A synthetic self-test can be run without accessing study data:
-
-```bash
-python mcphases_frozen_analysis.py --self-test
+```powershell
+python .\mcphases_posthoc_robustness_checked.py --data "D:\New paper\mcphases" --ridge-results ".\results\frozen_analysis_20261008_192018"
 ```
 
-## Running the post hoc robustness analysis
-
-After completing the frozen Ridge analysis:
-
-```bash
-python mcphases_posthoc_robustness_checked.py --data "<PATH_TO_MCPHASES_DATA>" --ridge-results "<PATH_TO_FROZEN_RIDGE_RESULTS>"
-```
-
-A synthetic self-test is also available.
-
-## Reproducibility and privacy
-
-All model development and hyperparameter selection are restricted to the permitted Round 1 training data. Round 2 predictive performance is not used for model tuning, recalibration, or redevelopment.
-
-The analysis scripts are designed to produce aggregate research outputs and do not export participant identifiers or participant-level predictions.
+No models were trained on restricted data while preparing this repository update. Reproduction does not authorize changes to the frozen protocol, eligibility, features, grids, or the use of Round 2 outcomes for redevelopment.
 
 ## License
 
-The source code in this repository is released under the MIT License.
-
-The mcPHASES dataset itself is not covered by this repository's MIT License and remains subject to the terms specified by PhysioNet.
+The source code is released under the existing MIT License. This repository's source-code license does not grant access to or change the restrictions governing the mcPHASES dataset.

@@ -1,0 +1,45 @@
+{
+  "status": "COMPLETE",
+  "analysis_role": "posthoc_reviewer_sensitivity",
+  "seed": 20261008,
+  "bootstrap_draws": 10000,
+  "alpha_grid": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0,
+    10000.0
+  ],
+  "eligibility": "unchanged original HR+steps seven-prior-day core population",
+  "features": "HR median and HR IQR only; original 24 HR feature columns",
+  "R1_evaluation": "tuning OOF diagnostics; not nested or unbiased performance",
+  "original_core_refitted": false,
+  "original_R2_predictions_regenerated": false,
+  "participant_level_exports": false,
+  "R2_used_for_tuning": false,
+  "new_script_sha256": "b7a4d0dacbf42ad2deeb2c2f2202b202f899ff08089a710e24aa46b7ea67b5f8",
+  "original_module_sha256": "ad8f7bd2962688219842d34a3dc35994dc29434f2164a3ff15bd17b634a0bfb7",
+  "versions": {
+    "duckdb": "1.5.6",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.9.1"
+  },
+  "python": "3.12.3",
+  "preregistered": false,
+  "reference_versions": {
+    "duckdb": "1.5.6",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.9.1"
+  },
+  "runtime_versions_match_reference": true,
+  "all_final_HR_only_models_frozen_before_R2_scoring": true,
+  "old_core_paired_CIs_available": false
+}

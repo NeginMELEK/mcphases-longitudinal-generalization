@@ -1,0 +1,4 @@
+extension,status,detail
+temperature,AVAILABLE,Prior-day lagged exported measurements; vendor provenance not certified
+HRV,AVAILABLE,Prior-day lagged exported measurements; vendor provenance not certified
+respiration,AVAILABLE,Prior-day lagged exported measurements; vendor provenance not certified

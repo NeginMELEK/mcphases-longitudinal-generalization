@@ -1,0 +1,7 @@
+item,check,status,detail
+1,target_identity_units,REQUIRES_REVIEW,Documented LH=mIU/mL and E3G=ng/mL; numeric ranges do not prove units or transcription accuracy.
+2,assay_comparability,REQUIRES_REVIEW,FAIL until round-specific wand/assay configuration and reporting conventions are documented.
+3,exact_day_alignment,REQUIRES_REVIEW,FAIL until specimen-versus-entry day and source day/timezone semantics are confirmed.
+4,duplicate_reconciliation,REQUIRES_REVIEW,Review per-table exact counts and exclusions; fail if any table is NOT_ASSESSED.
+5,strict_causal_feature_provenance,REQUIRES_REVIEW,"FAIL until vendor processing and historical availability are established, or the retrospective claim is explicitly amended."
+6,revised_eligibility,REQUIRES_REVIEW,Scenario counts are availability sensitivities; do not silently change the primary feature set or eligibility rule.

@@ -1,0 +1,5 @@
+experiment,target,status,candidate_count,fitting_calls,warning_count,warning_categories
+temporal,LH,COMPLETE,9,51,0,
+temporal,E3G,COMPLETE,9,51,0,
+independent,LH,COMPLETE,9,51,0,
+independent,E3G,COMPLETE,9,51,0,

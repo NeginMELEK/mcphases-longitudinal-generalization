@@ -1,0 +1,5 @@
+experiment,target,alpha,train_days,train_participants,test_days,test_participants,features,baseline_median,intercept_only_log,analysis_role
+temporal,LH,10000,2981,41,1677,20,24,3.6,4.014889029,posthoc_sensitivity
+temporal,E3G,10000,2980,41,1677,20,24,107.2,104.8283056,posthoc_sensitivity
+independent,LH,10000,1451,22,1677,20,24,3.4,3.879430371,posthoc_sensitivity
+independent,E3G,1000,1451,22,1677,20,24,118.7,119.7412703,posthoc_sensitivity

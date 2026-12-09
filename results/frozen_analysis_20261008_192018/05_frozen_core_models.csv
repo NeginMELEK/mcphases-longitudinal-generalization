@@ -1,0 +1,5 @@
+experiment,target,variant,alpha,train_participants,train_days,test_participants,test_days,features,baseline_median
+temporal,LH,core7,10000,41,2981,20,1677,36,3.6
+temporal,E3G,core7,1000,41,2980,20,1677,36,107.2
+independent,LH,core7,10000,22,1451,20,1677,36,3.4
+independent,E3G,core7,100,22,1451,20,1677,36,118.7

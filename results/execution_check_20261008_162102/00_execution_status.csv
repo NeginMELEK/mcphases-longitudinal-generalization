@@ -1,0 +1,9 @@
+table,stage,status,detail
+hormones_and_selfreport,target audit,COMPLETE,No hormone imputation or modeling
+resting_heart_rate,raw verification,COMPLETE,Exact full-row grouping; conservative conflict exclusion; no spill
+heart_rate_variability_details,raw verification,COMPLETE,Exact full-row grouping; conservative conflict exclusion; no spill
+respiratory_rate_summary,raw verification,COMPLETE,Exact full-row grouping; conservative conflict exclusion; no spill
+sleep,raw verification,COMPLETE,Exact full-row grouping; conservative conflict exclusion; no spill
+computed_temperature,raw verification,COMPLETE,Exact full-row grouping; conservative conflict exclusion; no spill
+heart_rate,raw verification,COMPLETE,Exact full-row grouping; conservative conflict exclusion; no spill
+steps,raw verification,COMPLETE,Exact full-row grouping; conservative conflict exclusion; no spill

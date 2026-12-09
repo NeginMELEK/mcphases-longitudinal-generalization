@@ -1,0 +1,23 @@
+table,round,field_class,token,rows,contributing_participants,interpretation
+hormones_and_selfreport,ALL,none_detected,,0,0,Absence of metadata is not evidence of identical assays
+resting_heart_rate,ALL,none_detected,,0,0,Absence of metadata is not evidence of identical assays
+heart_rate_variability_details,ALL,none_detected,,0,0,Absence of metadata is not evidence of identical assays
+respiratory_rate_summary,ALL,none_detected,,0,0,Absence of metadata is not evidence of identical assays
+sleep,ALL,none_detected,,0,0,Absence of metadata is not evidence of identical assays
+computed_temperature,ALL,none_detected,,0,0,Absence of metadata is not evidence of identical assays
+heart_rate,ALL,none_detected,,0,0,Absence of metadata is not evidence of identical assays
+steps,ALL,none_detected,,0,0,Absence of metadata is not evidence of identical assays
+active_minutes,ALL,none_detected,,0,0,No matching metadata column names
+active_zone_minutes,ALL,none_detected,,0,0,No matching metadata column names
+altitude,ALL,none_detected,,0,0,No matching metadata column names
+calories,ALL,none_detected,,0,0,No matching metadata column names
+demographic_vo2_max,ALL,none_detected,,0,0,No matching metadata column names
+distance,ALL,none_detected,,0,0,No matching metadata column names
+estimated_oxygen_variation,ALL,none_detected,,0,0,No matching metadata column names
+exercise,ALL,none_detected,,0,0,No matching metadata column names
+glucose,ALL,none_detected,,0,0,No matching metadata column names
+height_and_weight,ALL,no_round_attribution,,,,No participant/round fields; verify any assay documentation manually
+sleep_score,ALL,none_detected,,0,0,No matching metadata column names
+stress_score,ALL,none_detected,,0,0,No matching metadata column names
+time_in_heart_rate_zones,ALL,none_detected,,0,0,No matching metadata column names
+wrist_temperature,ALL,none_detected,,0,0,No matching metadata column names

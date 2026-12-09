@@ -1,0 +1,14 @@
+kind,name,unchanged
+raw_core_table,hormones_and_selfreport,True
+raw_core_table,heart_rate,True
+raw_core_table,steps,True
+completed_Ridge_file,run_manifest.json,True
+completed_Ridge_file,mcphases_frozen_analysis.py,True
+completed_Ridge_file,00_input_file_fingerprints.csv,True
+completed_Ridge_file,01_eligibility_counts.csv,True
+completed_Ridge_file,05_frozen_core_models.csv,True
+completed_Ridge_file,13_feature_dictionary.csv,True
+completed_Ridge_file,06_confirmatory_metrics.csv,True
+completed_Ridge_file,07_participant_independent_metrics.csv,True
+completed_Ridge_file,06_confirmatory_baseline_comparisons.csv,True
+completed_Ridge_file,07_participant_independent_baseline_comparisons.csv,True

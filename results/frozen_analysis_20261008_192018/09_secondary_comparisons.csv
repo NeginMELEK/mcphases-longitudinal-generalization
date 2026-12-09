@@ -1,0 +1,57 @@
+experiment,target,variant,comparison,improvement,improvement_pct,CI_level,CI_low,CI_high,valid_bootstrap_draws,primary_endpoint_supported,improvement_pct_CI_low,improvement_pct_CI_high,note
+temporal,LH,window1,constant_minus_model_MAE,0.2748869018,5.594065418,0.95,0.2277160511,0.3189773636,10000,,4.597211719,6.697259414,
+temporal,LH,window1,core7_minus_variant_MAE,-0.004606241189,,0.95,-0.02910080595,0.0217408477,10000,,,,Descriptive paired comparison on identical test rows
+temporal,E3G,window1,constant_minus_model_MAE,-1.39446373,-2.842583032,0.95,-2.837885514,0.07177990353,10000,,-6.824625501,0.1171679634,
+temporal,E3G,window1,core7_minus_variant_MAE,4.308285736,,0.95,1.575163961,7.355232781,10000,,,,Descriptive paired comparison on identical test rows
+independent,LH,window1,constant_minus_model_MAE,0.3384717716,6.695297406,0.95,0.2857708418,0.3861909593,10000,,5.543452603,7.947541892,
+independent,LH,window1,core7_minus_variant_MAE,-0.04538699224,,0.95,-0.06169003302,-0.02898579976,10000,,,,Descriptive paired comparison on identical test rows
+independent,E3G,window1,constant_minus_model_MAE,-3.40365525,-6.460325115,0.95,-5.161846856,-1.794512386,10000,,-10.80818242,-3.011673955,
+independent,E3G,window1,core7_minus_variant_MAE,18.22520592,,0.95,8.310410157,29.04364386,10000,,,,Descriptive paired comparison on identical test rows
+temporal,LH,window3,constant_minus_model_MAE,0.2793123627,5.68412543,0.95,0.2289337469,0.3270258077,10000,,4.65321984,6.870682072,
+temporal,LH,window3,core7_minus_variant_MAE,-0.0001807803254,,0.95,-0.01418573632,0.01458365864,10000,,,,Descriptive paired comparison on identical test rows
+temporal,E3G,window3,constant_minus_model_MAE,-0.540239587,-1.101266279,0.95,-1.156771313,0.04933212132,10000,,-2.742550296,0.09051345683,
+temporal,E3G,window3,core7_minus_variant_MAE,5.16250988,,0.95,1.828772337,8.754175484,10000,,,,Descriptive paired comparison on identical test rows
+independent,LH,window3,constant_minus_model_MAE,0.3578606841,7.078828756,0.95,0.3011328449,0.4098245686,10000,,5.843391177,8.427766062,
+independent,LH,window3,core7_minus_variant_MAE,-0.02599807974,,0.95,-0.03550928747,-0.01653379536,10000,,,,Descriptive paired comparison on identical test rows
+independent,E3G,window3,constant_minus_model_MAE,-6.7977614,-12.90252551,0.95,-10.59241333,-3.372435251,10000,,-21.84601145,-5.913635,
+independent,E3G,window3,core7_minus_variant_MAE,14.83109977,,0.95,6.897230967,23.6266559,10000,,,,Descriptive paired comparison on identical test rows
+temporal,LH,missingness_only,constant_minus_model_MAE,0.2648910873,5.39064634,0.95,0.2190270626,0.3075970557,10000,,4.412463146,6.439092035,
+temporal,LH,missingness_only,core7_minus_variant_MAE,-0.01460205566,,0.95,-0.048161351,0.02109492696,10000,,,,Descriptive paired comparison on identical test rows
+temporal,E3G,missingness_only,constant_minus_model_MAE,0.5358309368,1.092279344,0.95,-0.001757734984,1.016691011,10000,,-0.002563512174,2.470231683,
+temporal,E3G,missingness_only,core7_minus_variant_MAE,6.238580404,,0.95,1.947574968,10.72307823,10000,,,,Descriptive paired comparison on identical test rows
+independent,LH,missingness_only,constant_minus_model_MAE,0.3240301837,6.409628898,0.95,0.2727617255,0.3701887685,10000,,5.308429329,7.613227312,
+independent,LH,missingness_only,core7_minus_variant_MAE,-0.05982858009,,0.95,-0.08089117298,-0.03835294174,10000,,,,Descriptive paired comparison on identical test rows
+independent,E3G,missingness_only,constant_minus_model_MAE,-0.3985443707,-0.7564591648,0.95,-0.5849360919,-0.1822648692,10000,,-1.269964329,-0.2853632804,
+independent,E3G,missingness_only,core7_minus_variant_MAE,21.2303168,,0.95,10.06517004,33.51191982,10000,,,,Descriptive paired comparison on identical test rows
+temporal,LH,plus_temperature,constant_minus_model_MAE,0.2894938922,5.891323888,0.95,0.2292793391,0.3473659415,10000,,4.708966852,7.283610942,
+temporal,LH,plus_temperature,core7_minus_variant_MAE,0.01000074918,,0.95,0.004624947766,0.01646105613,10000,,,,Descriptive paired comparison on identical test rows
+temporal,E3G,plus_temperature,constant_minus_model_MAE,-0.9563046966,-1.949405671,0.95,-2.16627479,0.1643686502,10000,,-5.06613833,0.2870197796,
+temporal,E3G,plus_temperature,core7_minus_variant_MAE,4.74644477,,0.95,1.930041366,7.820030216,10000,,,,Descriptive paired comparison on identical test rows
+independent,LH,plus_temperature,constant_minus_model_MAE,0.386022531,7.635897193,0.95,0.3225172739,0.4458095824,10000,,6.268375183,9.154962096,
+independent,LH,plus_temperature,core7_minus_variant_MAE,0.002163767207,,0.95,0.0005573212566,0.004089949309,10000,,,,Descriptive paired comparison on identical test rows
+independent,E3G,plus_temperature,constant_minus_model_MAE,-17.58571808,-33.37866141,0.95,-26.34934088,-9.63099914,10000,,-55.07508387,-17.01744498,
+independent,E3G,plus_temperature,core7_minus_variant_MAE,4.043143094,,0.95,-0.6769535849,9.237200772,10000,,,,Descriptive paired comparison on identical test rows
+temporal,LH,plus_HRV,constant_minus_model_MAE,0.2441938904,4.969449576,0.95,0.1946082206,0.292501176,10000,,3.995592082,6.101204672,
+temporal,LH,plus_HRV,core7_minus_variant_MAE,-0.03529925261,,0.95,-0.0574758729,-0.01693114801,10000,,,,Descriptive paired comparison on identical test rows
+temporal,E3G,plus_HRV,constant_minus_model_MAE,-1.205860045,-2.458118651,0.95,-2.90345689,0.3757910559,10000,,-6.767940482,0.7049116386,
+temporal,E3G,plus_HRV,core7_minus_variant_MAE,4.496889421,,0.95,2.041792218,7.080013189,10000,,,,Descriptive paired comparison on identical test rows
+independent,LH,plus_HRV,constant_minus_model_MAE,0.2998291436,5.930909032,0.95,0.2500301201,0.3481012301,10000,,4.856473976,7.123464897,
+independent,LH,plus_HRV,core7_minus_variant_MAE,-0.08402962026,,0.95,-0.1140189497,-0.05810234496,10000,,,,Descriptive paired comparison on identical test rows
+independent,E3G,plus_HRV,constant_minus_model_MAE,-14.20664662,-26.96499769,0.95,-23.48093827,-5.951631806,10000,,-47.92861656,-10.98269834,
+independent,E3G,plus_HRV,core7_minus_variant_MAE,7.422214551,,0.95,3.25126518,11.94752984,10000,,,,Descriptive paired comparison on identical test rows
+temporal,LH,plus_respiration,constant_minus_model_MAE,0.2786505824,5.67065792,0.95,0.2098754388,0.3425565661,10000,,4.379979227,7.023387784,
+temporal,LH,plus_respiration,core7_minus_variant_MAE,-0.0008425605636,,0.95,-0.04070198365,0.03473961687,10000,,,,Descriptive paired comparison on identical test rows
+temporal,E3G,plus_respiration,constant_minus_model_MAE,-4.685136935,-9.550546538,0.95,-9.609530826,0.06009373497,10000,,-22.91732214,0.1105825037,
+temporal,E3G,plus_respiration,core7_minus_variant_MAE,1.017612532,,0.95,-2.259045464,3.763152603,10000,,,,Descriptive paired comparison on identical test rows
+independent,LH,plus_respiration,constant_minus_model_MAE,0.3367240063,6.660724925,0.95,0.2740020416,0.3957280447,10000,,5.430514649,8.030259267,
+independent,LH,plus_respiration,core7_minus_variant_MAE,-0.04713475756,,0.95,-0.0799407183,-0.01598834018,10000,,,,Descriptive paired comparison on identical test rows
+independent,E3G,plus_respiration,constant_minus_model_MAE,-14.43241216,-27.39351312,0.95,-22.20807788,-7.390931362,10000,,-45.76463832,-12.97018551,
+independent,E3G,plus_respiration,core7_minus_variant_MAE,7.196449012,,0.95,2.694260695,12.1561973,10000,,,,Descriptive paired comparison on identical test rows
+temporal,LH,plus_all_extensions,constant_minus_model_MAE,0.2766736332,5.630426163,0.95,0.2079221223,0.3413941892,10000,,4.335790412,7.00774694,
+temporal,LH,plus_all_extensions,core7_minus_variant_MAE,-0.002819509777,,0.95,-0.04810845885,0.03856203166,10000,,,,Descriptive paired comparison on identical test rows
+temporal,E3G,plus_all_extensions,constant_minus_model_MAE,-0.01375650008,-0.02804231681,0.95,-2.008816189,1.974445114,10000,,-4.60178732,3.69475238,
+temporal,E3G,plus_all_extensions,core7_minus_variant_MAE,5.688992967,,0.95,2.644359723,8.750341038,10000,,,,Descriptive paired comparison on identical test rows
+independent,LH,plus_all_extensions,constant_minus_model_MAE,0.3154854778,6.24060639,0.95,0.2522513273,0.3775255267,10000,,5.008256883,7.598184268,
+independent,LH,plus_all_extensions,core7_minus_variant_MAE,-0.06837328607,,0.95,-0.1139287862,-0.02589321124,10000,,,,Descriptive paired comparison on identical test rows
+independent,E3G,plus_all_extensions,constant_minus_model_MAE,-21.59239856,-40.98356164,0.95,-33.34263129,-11.3736261,10000,,-69.62748211,-20.30509057,
+independent,E3G,plus_all_extensions,core7_minus_variant_MAE,0.03646260779,,0.95,-5.826292925,5.719144787,10000,,,,Descriptive paired comparison on identical test rows

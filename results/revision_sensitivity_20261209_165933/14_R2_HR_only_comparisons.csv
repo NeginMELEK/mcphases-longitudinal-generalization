@@ -1,0 +1,9 @@
+stage,experiment,target,comparison,improvement,CI_level,CI_low,CI_high,valid_bootstrap_draws,participants,days,inference
+R2_frozen_test,temporal,LH,constant_median_minus_HR_only_MAE,0.2947257091,0.95,0.2339334408,0.3525030032,10000,20,1677,exploratory; conditional on fitted pipelines
+R2_frozen_test,temporal,LH,intercept_only_log_minus_HR_only_MAE,0.02983462175,0.95,-0.006033256108,0.06344238303,10000,20,1677,exploratory; conditional on fitted pipelines
+R2_frozen_test,temporal,E3G,constant_median_minus_HR_only_MAE,0.7809312853,0.95,0.12230302,1.464575672,10000,20,1677,exploratory; conditional on fitted pipelines
+R2_frozen_test,temporal,E3G,intercept_only_log_minus_HR_only_MAE,0.2451003485,0.95,-0.1995922217,0.7068714051,10000,20,1677,exploratory; conditional on fitted pipelines
+R2_frozen_test,independent,LH,constant_median_minus_HR_only_MAE,0.3335834979,0.95,0.2790590909,0.3832690747,10000,20,1677,exploratory; conditional on fitted pipelines
+R2_frozen_test,independent,LH,intercept_only_log_minus_HR_only_MAE,0.009553314114,0.95,-0.009476902945,0.02699270101,10000,20,1677,exploratory; conditional on fitted pipelines
+R2_frozen_test,independent,E3G,constant_median_minus_HR_only_MAE,-4.410302669,0.95,-9.34373051,0.1625783979,10000,20,1677,exploratory; conditional on fitted pipelines
+R2_frozen_test,independent,E3G,intercept_only_log_minus_HR_only_MAE,-4.011758298,0.95,-8.917463209,0.5766730112,10000,20,1677,exploratory; conditional on fitted pipelines

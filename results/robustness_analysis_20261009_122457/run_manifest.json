@@ -1,0 +1,142 @@
+{
+  "protocol": "frozen_post_hoc_HR_steps_robustness",
+  "status": "COMPLETE_EXPLORATORY_WITH_RIDGE_PAIRED_CI_UNAVAILABLE",
+  "seed": 20261008,
+  "bootstrap_draws": 10000,
+  "descriptive_CI_level": 0.95,
+  "models": [
+    "elastic_net",
+    "rbf_svr",
+    "random_forest"
+  ],
+  "grid_axes": {
+    "elastic_net": {
+      "alpha": [
+        1.0,
+        0.1,
+        0.01,
+        0.001,
+        0.0001
+      ],
+      "l1_ratio": [
+        0.9,
+        0.5,
+        0.1
+      ]
+    },
+    "rbf_svr": {
+      "C": [
+        0.1,
+        1.0,
+        10.0,
+        100.0
+      ],
+      "epsilon": [
+        0.2,
+        0.1,
+        0.05
+      ],
+      "gamma": [
+        0.01,
+        0.1,
+        "scale"
+      ]
+    },
+    "random_forest": {
+      "max_depth": [
+        3,
+        6,
+        null
+      ],
+      "min_samples_leaf": [
+        20,
+        5
+      ],
+      "max_features": [
+        "sqrt",
+        0.5
+      ]
+    }
+  },
+  "fixed_settings": {
+    "elastic_net": {
+      "fit_intercept": true,
+      "selection": "cyclic",
+      "max_iter": 100000,
+      "tol": 1e-05,
+      "positive": false,
+      "warm_start": false,
+      "precompute": false
+    },
+    "rbf_svr": {
+      "kernel": "rbf",
+      "tol": 0.001,
+      "shrinking": true,
+      "cache_size": 512,
+      "max_iter": -1
+    },
+    "random_forest": {
+      "n_estimators": 300,
+      "criterion": "squared_error",
+      "bootstrap": false,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.01,
+      "max_samples": null,
+      "oob_score": false,
+      "ccp_alpha": 0.0,
+      "min_impurity_decrease": 0.0,
+      "max_leaf_nodes": null,
+      "warm_start": false,
+      "random_state": 20261008,
+      "n_jobs": 2
+    }
+  },
+  "candidate_enumeration": "itertools.product over axes in the recorded insertion order; rightmost axis varies fastest",
+  "tie_rule": "first numerical tie, rtol=1e-12, atol=1e-12",
+  "CV_selection": "pooled R1 grouped OOF participant-balanced original-unit MAE",
+  "expected_CV_fits": 1260,
+  "expected_final_fits": 12,
+  "preprocessing": "exact copied original training median/fill0/weighted mean-std/scale<1e-12 -> 1",
+  "R2_performance_used_for_development": false,
+  "all_12_frozen_before_R2_scoring": true,
+  "Ridge_refitted": false,
+  "Ridge_predict_called": false,
+  "participant_level_exports": false,
+  "paired_Ridge_difference_CI": "NOT_COMPUTABLE_FROM_SAVED_AGGREGATES; no Ridge predictions rerun",
+  "script_sha256": "f18641bef308681d1eab40ce239fec5e4380737074bdaf696c125be04dcb6989",
+  "original_script_sha256": "ad8f7bd2962688219842d34a3dc35994dc29434f2164a3ff15bd17b634a0bfb7",
+  "original_canonical_sha256": "ad8f7bd2962688219842d34a3dc35994dc29434f2164a3ff15bd17b634a0bfb7",
+  "reference_directory_name": "frozen_analysis_20261008_192018",
+  "reference_file_hashes": {
+    "run_manifest.json": "5ed7798402bb10902cd59f62298fc44d4f5da1003aef4e88a0feed1c28276a4c",
+    "mcphases_frozen_analysis.py": "ad8f7bd2962688219842d34a3dc35994dc29434f2164a3ff15bd17b634a0bfb7",
+    "00_input_file_fingerprints.csv": "a5066127c4a8639d1973c9b2082f44d04969377bb3166674785d9e09d8d4f146",
+    "01_eligibility_counts.csv": "541787299dec9d0f684bd99ea82521f8e4e435cfb37ba0b948814856d73a70d2",
+    "05_frozen_core_models.csv": "78f009fea0118bccd5ce7a979b61233e8c28e0c0029553611b83dc63495b0b7e",
+    "13_feature_dictionary.csv": "b57ebea9b179b62472ea1766afecd9e20760948ae9ca508a06a38c39584ef4bb",
+    "06_confirmatory_metrics.csv": "dd012603b2fe82d40302d658d8c997818c9752ad6526e9ea9a6e3196534996bb",
+    "07_participant_independent_metrics.csv": "f394f7c2fd4d0ca06b9c340ca84d7dda4b40e14c0307286bc6dce72019446c6c",
+    "06_confirmatory_baseline_comparisons.csv": "593cf46497bdbecac51ad551fd5da6b4fd5ec063d1eb3b62ee603663ab1ef517",
+    "07_participant_independent_baseline_comparisons.csv": "7238a40a9a0c38870055ae1e5cb61ec5611f3597e10083c28f83e71226d0190a"
+  },
+  "reference_package_versions": {
+    "duckdb": "1.5.6",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.9.1"
+  },
+  "versions": {
+    "duckdb": "1.5.6",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.9.1"
+  },
+  "python": "3.12.3",
+  "implementation_conventions": "Frozen POST HOC mcPHASES robustness analysis; LOCAL, AGGREGATE OUTPUT ONLY.\n\nPython >=3.10. Dependencies: duckdb numpy pandas scipy scikit-learn.\nThe completed Ridge directory is READ ONLY. No Ridge estimator is fitted,\npredicted with, retuned, or rerun. Its aggregate results are imported only after\nall 12 exploratory pipelines have been fitted and frozen. No network operations,\nparticipant exports, fitted-model exports, coefficients or predictions are saved.\n\nUse the original mcphases_frozen_analysis.py saved INSIDE the completed results\ndirectory. Its verified source supplies data cleaning, seven-day construction,\nparticipant weights, folds, baseline and bootstrap summary functions. The exact\noriginal imputation/scaling and prediction statements are copied below.\n\nOnly Elastic Net, RBF-SVR and Random Forest are fitted, on the unchanged seven-day\nHR + steps core. All hyperparameter development uses R1 alone. No multimodal\nextensions, outcome-informed exclusions, feature selection, recalibration or\ngrid expansion. Each target/experiment has its own R1-only tuning and final fit.\nFive original seeded participant folds; pooled OOF original-unit PB MAE;\nfirst enumerated numerical tie (rtol=atol=1e-12). Targets remain log1p without\nadditional outcome standardization. Predictions are expm1, truncated at zero.\n\nRidge-vs-exploratory POINT differences are reported on the verified identical\nobservations. Paired difference CIs against Ridge CANNOT be recovered from its\naggregate files: participant-level Ridge errors/predictions were not saved.\nThese CIs are explicitly NOT_COMPUTABLE_FROM_SAVED_AGGREGATES. Marginal Ridge\nCIs are copied unchanged. No independent-CI subtraction is substituted. All new\nmodel metrics and paired comparisons with the unchanged constant baseline use\n10,000 participant resamples and descriptive 95% intervals, with no refitting.\n\nEvery failed candidate, convergence failure or nonfinite prediction STOPS the\nrun with SEARCH_INCOMPLETE; no candidates are silently removed. All inputs and\ncompleted Ridge files are hashed before/after; a change invalidates the run.\n\nExample (PowerShell, from D:\\New paper):\n  py .\\mcphases_posthoc_robustness.py --self-test\n  py .\\mcphases_posthoc_robustness.py --data \"D:\\New paper\\mcphases\" `\n     --ridge-results \"D:\\New paper\\frozen_analysis_20261008_192018\"\n",
+  "final_fit_count": 12,
+  "CV_fit_count": 1260,
+  "all_searches_complete": true,
+  "raw_and_Ridge_files_unchanged": true
+}

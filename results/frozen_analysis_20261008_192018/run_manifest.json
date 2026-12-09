@@ -1,0 +1,29 @@
+{
+  "protocol": "amended_HR_steps_retrospective_lagged_R1_R2",
+  "seed": 20261008,
+  "bootstrap_draws": 10000,
+  "alpha_grid": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0,
+    10000.0
+  ],
+  "status": "COMPLETE",
+  "R2_performance_used_for_development": false,
+  "participant_level_exports": false,
+  "script_sha256": "ad8f7bd2962688219842d34a3dc35994dc29434f2164a3ff15bd17b634a0bfb7",
+  "versions": {
+    "duckdb": "1.5.6",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.9.1"
+  },
+  "python": "3.12.3",
+  "implementation_conventions": "Frozen amended mcPHASES analysis. OFFLINE, aggregate output only.\nPython >=3.10; dependencies: duckdb numpy pandas scipy scikit-learn.\nRun:\n  py mcphases_frozen_analysis.py --data \"D:\\New paper\\mcphases\"\n\nNo network code, row-level exports, saved fitted models, or disk spill. Raw data\nand fitted pipelines stay in RAM. Input files are never changed. The OS can use\nvirtual memory and background sync; choose a local nonsynced output location.\n\nPrimary: R1->R2, 7 prior days, HR median/IQR + step total, two separate targets.\nSecondary: R1-only participants -> returning R2 participants, same core.\nCore eligibility and cleaning exactly follow the conservative execution audit:\none valid HR and steps event on every preceding day, full-record conflicts\nremoved, exact parsed-text duplicates collapsed, valid time-only clocks.\nTarget eligibility: one unique finite nonnegative value per participant/day.\nNo target imputation, phase/calendar predictors, RHR, sleep, stress, glucose,\nPdG or previous hormone predictors. Date gaps and round boundaries stay intact.\n\nRun stops BEFORE ANY FIT if eligible counts differ from the approved audit.\nBoth core pipelines and constants freeze before R2 scoring. Confirmatory outputs\nare saved first, then participant-independent core outputs. Only then do the\nfixed secondary windows, missingness comparator, and multimodal extensions run.\nNo code path selects features/models based on R2 performance.\n\nSecondary variants, each for BOTH experiments and targets: window1, window3,\nmissingness-only, core+temperature, core+HRV, core+respiration, core+all three.\nThey use the same 7-day-core eligible rows; extension missingness never drops\nrows. A missing/invalid extension table is recorded as NOT_ASSESSED; core\nresults are preserved. No unknown schema or clock format is silently guessed.\n\nImplementation conventions fixed before execution:\n* daily HR median/IQR use equal weight per distinct timestamp; steps sum.\n* HRV and respiration: daily median; temperature: longest nonoverlapping valid\n  completed episode by elapsed duration (earliest end breaks a tie).\n* 7-day features per daily measure: last, mean3, mean7, SD7 (ddof=1), slope7;\n  slope/SD need >=3 observed days. Counts3/7 and missing indicators accompany\n  those features. 3-day variant: last, mean3, SD3, slope3, count3 and indicators.\n  1-day variant: last, count1 and missing indicator. Counts mean observed days,\n  not sample counts. Core missingness-only columns may be constant by design.\n* medians for imputation use training rows only; fully missing columns fill 0\n  with missing flags preserved. Scaling is training-only participant-weighted.\n* row weights n_rows/(n_people*n_rows_for_person): equal total person weight,\n  mean weight 1. Ridge on log1p y, SVD solver; alpha=10**[-4,...,4].\n* five fixed seeded participant folds per experiment, shared across targets;\n  penalty minimizes pooled out-of-fold participant-balanced original-unit MAE;\n  numerical ties choose larger alpha. No holdout values enter these choices.\n* median baseline is participant-weighted ORIGINAL-unit training median.\n* PB RMSE = sqrt(mean participant MSE); signed bias = prediction minus truth.\n* calibration is descriptive weighted OLS: observed = intercept+slope*predicted;\n  undefined for constant predictions; never used to update predictions.\n* Spearman: unweighted mean of within-person coefficients, >=10 pairs and\n  nonconstant prediction/truth; report median and included/excluded people.\n* 10,000 paired participant bootstrap draws, entire series kept together;\n  no model refitting. Confidence intervals describe test-person uncertainty,\n  conditional on fitted training data. Primary co-endpoints use 97.5% intervals\n  on MAE improvements; all other intervals descriptive 95%.\n\nRound 2 outcome distributions were previously audited; predictive performance\nmust not be used for redevelopment. This is retrospective lagged prediction,\nnot verified real-time forecasting or proof of assay equivalence.\n"
+}

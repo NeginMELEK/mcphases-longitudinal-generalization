@@ -1,0 +1,15 @@
+table,round,key_definition,status,rows_without_complete_key,event_keys,key_collision_groups,key_collision_extra_rows,conflicting_record_groups,measurement_conflict_groups,rows_in_measurement_conflicts,keys_with_invalid_or_missing_value
+computed_temperature,R1,id|round|end_day|sleep_start_day_in_study|sleep_start_timestamp|sleep_end_day_in_study|sleep_end_timestamp,COMPLETE,0,3258,0,0,0,0,0,0
+computed_temperature,R2,id|round|end_day|sleep_start_day_in_study|sleep_start_timestamp|sleep_end_day_in_study|sleep_end_timestamp,COMPLETE,0,1921,108,396,0,0,0,0
+heart_rate,R1,id|round|day|timestamp,COMPLETE,0,39812695,0,0,0,0,0,0
+heart_rate,R2,id|round|day|timestamp,COMPLETE,0,22231224,748169,1056357,0,0,0,0
+heart_rate_variability_details,R1,id|round|day|timestamp,COMPLETE,0,254508,0,0,0,0,0,90
+heart_rate_variability_details,R2,id|round|day|timestamp,COMPLETE,0,173410,5779,8344,0,0,0,130
+respiratory_rate_summary,R1,id|round|day|timestamp,COMPLETE,0,3097,0,0,0,0,0,53
+respiratory_rate_summary,R2,id|round|day|timestamp,COMPLETE,0,2762,326,442,2,2,5,65
+resting_heart_rate,R1,id|round|day,COMPLETE,0,3698,0,0,0,0,0,782
+resting_heart_rate,R2,id|round|day,COMPLETE,0,1961,1956,8078,1956,1944,10010,551
+sleep,R1,id|round|end_day|sleep_start_day_in_study|sleep_start_timestamp|sleep_end_day_in_study|sleep_end_timestamp,COMPLETE,0,4111,0,0,0,0,0,0
+sleep,R2,id|round|end_day|sleep_start_day_in_study|sleep_start_timestamp|sleep_end_day_in_study|sleep_end_timestamp,COMPLETE,0,9895,666,759,306,1,2,0
+steps,R1,id|round|day|timestamp,COMPLETE,0,2013749,0,0,0,0,0,0
+steps,R2,id|round|day|timestamp,COMPLETE,0,2412323,1741663,3240877,1122984,1122984,3390885,0

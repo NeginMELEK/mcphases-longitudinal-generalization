@@ -1,0 +1,3 @@
+experiment,target,variant,comparison,improvement,improvement_pct,CI_level,CI_low,CI_high,valid_bootstrap_draws,primary_endpoint_supported,improvement_pct_CI_low,improvement_pct_CI_high
+independent,LH,core7,constant_minus_model_MAE,0.3838587638,7.593095795,0.95,0.3206675945,0.4427383296,10000,,6.238136147,9.087826899
+independent,E3G,core7,constant_minus_model_MAE,-21.62886117,-41.05276967,0.95,-33.99868778,-10.38323842,10000,,-69.62354087,-18.46110241

@@ -1,0 +1,352 @@
+{
+  "models_trained_for_repository_update": false,
+  "restricted_raw_data_in_workspace": false,
+  "csv_record_level": "aggregate",
+  "unchanged_existing_script_blobs": {
+    "mcphases_frozen_analysis.py": "61972b59b9eb0a6835977ebb36bf35a13970e11e",
+    "mcphases_posthoc_robustness_checked.py": "562a884aced64bd5a2348b0ca81460053ef16bbc"
+  },
+  "new_script_sha256": "b7a4d0dacbf42ad2deeb2c2f2202b202f899ff08089a710e24aa46b7ea67b5f8",
+  "aggregate_tables": [
+    {
+      "path": "results/execution_check_20261008_162102/00_execution_status.csv",
+      "rows": 8,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/execution_check_20261008_162102/01_schema_and_integrity.csv",
+      "rows": 8,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/execution_check_20261008_162102/02_hormone_distributions.csv",
+      "rows": 4,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/execution_check_20261008_162102/03_raw_assay_metadata.csv",
+      "rows": 22,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/execution_check_20261008_162102/04_hormone_day_keys.csv",
+      "rows": 4,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/execution_check_20261008_162102/05_membership.csv",
+      "rows": 5,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/execution_check_20261008_162102/06_exact_duplicates.csv",
+      "rows": 14,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/execution_check_20261008_162102/07_key_conflicts.csv",
+      "rows": 14,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/execution_check_20261008_162102/08_episode_overlap.csv",
+      "rows": 4,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/execution_check_20261008_162102/09_day_alignment.csv",
+      "rows": 14,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/execution_check_20261008_162102/10_prior_day_representation.csv",
+      "rows": 14,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/execution_check_20261008_162102/11_seven_day_eligibility.csv",
+      "rows": 160,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/execution_check_20261008_162102/12_document_scan.csv",
+      "rows": 3,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/execution_check_20261008_162102/13_document_evidence.csv",
+      "rows": 5,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/execution_check_20261008_162102/14_execution_gate.csv",
+      "rows": 6,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/00_input_file_fingerprints.csv",
+      "rows": 6,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/01_eligibility_counts.csv",
+      "rows": 6,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/02_cleaning_aggregates.csv",
+      "rows": 4,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/03_target_integrity.csv",
+      "rows": 4,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/04_R1_cross_validation.csv",
+      "rows": 36,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/05_frozen_core_models.csv",
+      "rows": 4,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/06_confirmatory_baseline_comparisons.csv",
+      "rows": 2,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/06_confirmatory_metrics.csv",
+      "rows": 40,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/07_participant_independent_baseline_comparisons.csv",
+      "rows": 2,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/07_participant_independent_metrics.csv",
+      "rows": 40,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/08_secondary_metrics.csv",
+      "rows": 560,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/09_secondary_comparisons.csv",
+      "rows": 56,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/10_input_stability_check.csv",
+      "rows": 6,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/11_all_R1_cross_validation.csv",
+      "rows": 288,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/12_all_model_settings.csv",
+      "rows": 32,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/13_feature_dictionary.csv",
+      "rows": 309,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/14_extension_status.csv",
+      "rows": 3,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/15_all_cleaning_aggregates.csv",
+      "rows": 10,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/frozen_analysis_20261008_192018/16_extension_coverage_on_core_cohort.csv",
+      "rows": 12,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/revision_sensitivity_20261209_165933/00_input_file_fingerprints.csv",
+      "rows": 3,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/revision_sensitivity_20261209_165933/01_eligibility_counts.csv",
+      "rows": 6,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/revision_sensitivity_20261209_165933/02_cleaning_aggregates.csv",
+      "rows": 4,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/revision_sensitivity_20261209_165933/03_target_integrity.csv",
+      "rows": 4,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/revision_sensitivity_20261209_165933/04_hormone_distributions.csv",
+      "rows": 8,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/revision_sensitivity_20261209_165933/05_R1_completed_core_reference.csv",
+      "rows": 8,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/revision_sensitivity_20261209_165933/06_R1_core_baseline_point_comparisons.csv",
+      "rows": 8,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/revision_sensitivity_20261209_165933/07_R1_fold_aggregate_counts.csv",
+      "rows": 20,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/revision_sensitivity_20261209_165933/08_R1_HR_only_cross_validation.csv",
+      "rows": 36,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/revision_sensitivity_20261209_165933/09_frozen_HR_only_settings.csv",
+      "rows": 4,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/revision_sensitivity_20261209_165933/10_fit_diagnostics.csv",
+      "rows": 4,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/revision_sensitivity_20261209_165933/11_R1_HR_only_and_baseline_metrics.csv",
+      "rows": 120,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/revision_sensitivity_20261209_165933/12_R1_HR_only_comparisons.csv",
+      "rows": 8,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/revision_sensitivity_20261209_165933/13_R2_HR_only_and_baseline_metrics.csv",
+      "rows": 120,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/revision_sensitivity_20261209_165933/14_R2_HR_only_comparisons.csv",
+      "rows": 8,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/revision_sensitivity_20261209_165933/15_R2_core_vs_HR_only_point_changes.csv",
+      "rows": 4,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/revision_sensitivity_20261209_165933/16_R2_compact_comparison.csv",
+      "rows": 16,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/revision_sensitivity_20261209_165933/17_readonly_stability_checks.csv",
+      "rows": 4,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/robustness_analysis_20261009_122457/00_input_file_fingerprints.csv",
+      "rows": 3,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/robustness_analysis_20261009_122457/01_eligibility_counts.csv",
+      "rows": 6,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/robustness_analysis_20261009_122457/02_cleaning_aggregates.csv",
+      "rows": 4,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/robustness_analysis_20261009_122457/03_target_integrity.csv",
+      "rows": 4,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/robustness_analysis_20261009_122457/04_fit_diagnostics.csv",
+      "rows": 1272,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/robustness_analysis_20261009_122457/05_R1_cross_validation.csv",
+      "rows": 252,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/robustness_analysis_20261009_122457/06_frozen_exploratory_models.csv",
+      "rows": 12,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/robustness_analysis_20261009_122457/07_exploratory_metrics.csv",
+      "rows": 160,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/robustness_analysis_20261009_122457/08_exploratory_baseline_comparisons.csv",
+      "rows": 12,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/robustness_analysis_20261009_122457/09_completed_Ridge_baseline_comparisons_unchanged.csv",
+      "rows": 4,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/robustness_analysis_20261009_122457/09_completed_Ridge_metrics_unchanged.csv",
+      "rows": 40,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/robustness_analysis_20261009_122457/10_Ridge_point_comparisons.csv",
+      "rows": 12,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/robustness_analysis_20261009_122457/11_compact_comparison.csv",
+      "rows": 20,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/robustness_analysis_20261009_122457/12_feature_dictionary.csv",
+      "rows": 36,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/robustness_analysis_20261009_122457/13_R1_fold_aggregate_counts.csv",
+      "rows": 20,
+      "record_level": "aggregate"
+    },
+    {
+      "path": "results/robustness_analysis_20261009_122457/14_input_and_Ridge_stability.csv",
+      "rows": 13,
+      "record_level": "aggregate"
+    }
+  ]
+}

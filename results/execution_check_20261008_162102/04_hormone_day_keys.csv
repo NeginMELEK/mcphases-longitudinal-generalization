@@ -1,0 +1,5 @@
+target,round,repeated_day_extra_rows,conflicting_valid_value_days,eligible_observed_target_days,clock_time_available,specimen_vs_entry_day_verified
+LH,R1,0,0,3475,False,False
+LH,R2,0,0,1864,False,False
+E3G,R1,0,0,3474,False,False
+E3G,R2,0,0,1864,False,False

@@ -1,0 +1,11 @@
+modality,round,keyed_source_rows,conflicting_record_keys,measurement_conflict_keys,invalid_value_keys,retained_days,retained_participants
+heart_rate,R1,39812695,0,0,0,3483,41
+heart_rate,R2,23287581,0,0,0,1960,20
+steps,R1,2013749,0,0,0,3573,42
+steps,R2,5653200,1122984,1122984,0,1961,20
+temperature,R1,3258,0,0,0,3258,42
+temperature,R2,2317,0,0,0,1869,20
+HRV,R1,254508,0,0,90,2876,40
+HRV,R2,181754,0,0,130,1961,20
+respiration,R1,3097,0,0,53,2807,40
+respiration,R2,3204,2,2,65,1851,20

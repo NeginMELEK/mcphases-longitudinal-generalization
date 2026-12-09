@@ -1,0 +1,9 @@
+experiment,target,estimator,R1_grouped_OOF_PB_MAE,selected_alpha,interpretation,row_predictions_retained
+temporal,LH,completed_core_Ridge,3.142634517,10000,development/tuning OOF; not unbiased nested validation,False
+temporal,LH,completed_intercept_only_log,3.136815643,10000,development/tuning OOF; not unbiased nested validation,False
+temporal,E3G,completed_core_Ridge,72.23164524,1000,development/tuning OOF; not unbiased nested validation,False
+temporal,E3G,completed_intercept_only_log,73.04414204,10000,development/tuning OOF; not unbiased nested validation,False
+independent,LH,completed_core_Ridge,3.091669539,10000,development/tuning OOF; not unbiased nested validation,False
+independent,LH,completed_intercept_only_log,3.089459883,10000,development/tuning OOF; not unbiased nested validation,False
+independent,E3G,completed_core_Ridge,75.80907871,100,development/tuning OOF; not unbiased nested validation,False
+independent,E3G,completed_intercept_only_log,77.69765209,10000,development/tuning OOF; not unbiased nested validation,False

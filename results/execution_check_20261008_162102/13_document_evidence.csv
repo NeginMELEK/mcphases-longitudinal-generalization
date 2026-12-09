@@ -1,0 +1,6 @@
+document_number,token,matching_blocks,blocks_also_mentioning_R1,blocks_also_mentioning_R2,interpretation
+2,Mira,1,1,1,"Lexical co-occurrence only; manually verify locally. Not evidence of equivalence, change, or causality."
+2,Max,1,0,0,"Lexical co-occurrence only; manually verify locally. Not evidence of equivalence, change, or causality."
+2,LH_unit_mIU_mL,1,1,1,"Lexical co-occurrence only; manually verify locally. Not evidence of equivalence, change, or causality."
+2,E3G_unit_ng_mL,1,1,1,"Lexical co-occurrence only; manually verify locally. Not evidence of equivalence, change, or causality."
+2,baseline,3,1,1,"Lexical co-occurrence only; manually verify locally. Not evidence of equivalence, change, or causality."

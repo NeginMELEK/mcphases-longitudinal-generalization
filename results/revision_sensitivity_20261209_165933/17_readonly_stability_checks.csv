@@ -1,0 +1,5 @@
+kind,item,unchanged
+raw_input,hormones_and_selfreport,True
+raw_input,heart_rate,True
+raw_input,steps,True
+completed_reference,all_reference_files,True
