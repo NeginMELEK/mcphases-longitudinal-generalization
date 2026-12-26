@@ -1,0 +1,5 @@
+modality,round,keyed_source_rows,conflicting_record_keys,measurement_conflict_keys,invalid_value_keys,retained_days,retained_participants
+heart_rate,R1,39812695,0,0,0,3483,41
+heart_rate,R2,23287581,0,0,0,1960,20
+steps,R1,2013749,0,0,0,3573,42
+steps,R2,5653200,1122984,1122984,0,1961,20

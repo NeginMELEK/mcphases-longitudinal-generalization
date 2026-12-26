@@ -1,0 +1,29 @@
+experiment,target,estimator,metric,value,CI_level,CI_low,CI_high,valid_bootstrap_draws,test_participants,test_days,analysis_role,bootstrap_refits_models,figure_panel,marker,role
+temporal,LH,constant_median,PB_MAE,4.913902167,0.95,4.202899333,5.666143506,10000,20,1677,posthoc_fixed_setting_reproduction,False,A  Temporal: LH,D,training-derived constant
+temporal,LH,intercept_only_log,PB_MAE,4.649011079,0.95,3.956604872,5.391976761,10000,20,1677,posthoc_fixed_setting_reproduction,False,A  Temporal: LH,D,training-derived constant
+temporal,LH,ridge_core,PB_MAE,4.634409024,0.95,3.934330251,5.376639908,10000,20,1677,posthoc_fixed_setting_reproduction,False,A  Temporal: LH,s,original Ridge
+temporal,LH,ridge_hr_only,PB_MAE,4.619176458,0.95,3.920806311,5.360410996,10000,20,1677,posthoc_fixed_setting_reproduction,False,A  Temporal: LH,o,post hoc fitted specification
+temporal,LH,elastic_net,PB_MAE,4.649011079,0.95,3.956604872,5.391976761,10000,20,1677,posthoc_fixed_setting_reproduction,False,A  Temporal: LH,o,post hoc fitted specification
+temporal,LH,rbf_svr,PB_MAE,4.968322945,0.95,4.257085583,5.711753677,10000,20,1677,posthoc_fixed_setting_reproduction,False,A  Temporal: LH,o,post hoc fitted specification
+temporal,LH,random_forest,PB_MAE,4.610720687,0.95,3.90979386,5.355345903,10000,20,1677,posthoc_fixed_setting_reproduction,False,A  Temporal: LH,o,post hoc fitted specification
+independent,LH,constant_median,PB_MAE,5.055365745,0.95,4.335477993,5.809299241,10000,20,1677,posthoc_fixed_setting_reproduction,False,B  Participant-independent: LH,D,training-derived constant
+independent,LH,intercept_only_log,PB_MAE,4.731335562,0.95,4.031306498,5.478996677,10000,20,1677,posthoc_fixed_setting_reproduction,False,B  Participant-independent: LH,D,training-derived constant
+independent,LH,ridge_core,PB_MAE,4.671506982,0.95,3.970920048,5.417607653,10000,20,1677,posthoc_fixed_setting_reproduction,False,B  Participant-independent: LH,s,original Ridge
+independent,LH,ridge_hr_only,PB_MAE,4.721782248,0.95,4.021167518,5.468815155,10000,20,1677,posthoc_fixed_setting_reproduction,False,B  Participant-independent: LH,o,post hoc fitted specification
+independent,LH,elastic_net,PB_MAE,4.731335562,0.95,4.031306498,5.478996677,10000,20,1677,posthoc_fixed_setting_reproduction,False,B  Participant-independent: LH,o,post hoc fitted specification
+independent,LH,rbf_svr,PB_MAE,4.881217334,0.95,4.170160605,5.628392953,10000,20,1677,posthoc_fixed_setting_reproduction,False,B  Participant-independent: LH,o,post hoc fitted specification
+independent,LH,random_forest,PB_MAE,4.671120945,0.95,3.969879352,5.419338149,10000,20,1677,posthoc_fixed_setting_reproduction,False,B  Participant-independent: LH,o,post hoc fitted specification
+temporal,E3G,constant_median,PB_MAE,49.05621805,0.95,39.05878696,65.5522093,10000,20,1677,posthoc_fixed_setting_reproduction,False,C  Temporal: E3G,D,training-derived constant
+temporal,E3G,intercept_only_log,PB_MAE,48.52038711,0.95,38.19023622,65.49052262,10000,20,1677,posthoc_fixed_setting_reproduction,False,C  Temporal: E3G,D,training-derived constant
+temporal,E3G,ridge_core,PB_MAE,54.75896751,0.95,45.05304987,69.91159498,10000,20,1677,posthoc_fixed_setting_reproduction,False,C  Temporal: E3G,s,original Ridge
+temporal,E3G,ridge_hr_only,PB_MAE,48.27528676,0.95,37.94669106,65.32963987,10000,20,1677,posthoc_fixed_setting_reproduction,False,C  Temporal: E3G,o,post hoc fitted specification
+temporal,E3G,elastic_net,PB_MAE,54.57434019,0.95,44.88848799,69.81937463,10000,20,1677,posthoc_fixed_setting_reproduction,False,C  Temporal: E3G,o,post hoc fitted specification
+temporal,E3G,rbf_svr,PB_MAE,58.6038917,0.95,48.39800179,73.24385601,10000,20,1677,posthoc_fixed_setting_reproduction,False,C  Temporal: E3G,o,post hoc fitted specification
+temporal,E3G,random_forest,PB_MAE,50.72610369,0.95,41.30095425,66.47878502,10000,20,1677,posthoc_fixed_setting_reproduction,False,C  Temporal: E3G,o,post hoc fitted specification
+independent,E3G,constant_median,PB_MAE,52.68551024,0.95,43.87250893,67.48830343,10000,20,1677,posthoc_fixed_setting_reproduction,False,D  Participant-independent: E3G,D,training-derived constant
+independent,E3G,intercept_only_log,PB_MAE,53.08405461,0.95,44.36579553,67.74065696,10000,20,1677,posthoc_fixed_setting_reproduction,False,D  Participant-independent: E3G,D,training-derived constant
+independent,E3G,ridge_core,PB_MAE,74.31437141,0.95,59.36458889,91.64163347,10000,20,1677,posthoc_fixed_setting_reproduction,False,D  Participant-independent: E3G,s,original Ridge
+independent,E3G,ridge_hr_only,PB_MAE,57.09581291,0.95,45.9891982,73.62224778,10000,20,1677,posthoc_fixed_setting_reproduction,False,D  Participant-independent: E3G,o,post hoc fitted specification
+independent,E3G,elastic_net,PB_MAE,74.38548494,0.95,59.54281396,91.59205559,10000,20,1677,posthoc_fixed_setting_reproduction,False,D  Participant-independent: E3G,o,post hoc fitted specification
+independent,E3G,rbf_svr,PB_MAE,69.63149937,0.95,56.27147302,85.93258369,10000,20,1677,posthoc_fixed_setting_reproduction,False,D  Participant-independent: E3G,o,post hoc fitted specification
+independent,E3G,random_forest,PB_MAE,65.75311733,0.95,53.32025994,82.65210052,10000,20,1677,posthoc_fixed_setting_reproduction,False,D  Participant-independent: E3G,o,post hoc fitted specification

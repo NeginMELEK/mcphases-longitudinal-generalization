@@ -1,0 +1,35 @@
+{
+  "status": "COMPLETE_POSTHOC_FIXED_REPLAY",
+  "analysis_role": "posthoc_fixed_setting_reproduction_for_paired_test_participant_comparisons",
+  "script_sha256": "df3ac454d045f5b7470965694fcf6819feee9071600501cc425a5c96f4289fe4",
+  "spec_sha256": "47a991a326fe0efd87eefe94fd599f16d5e787c5c29b0de48ddf12f734190420",
+  "source_code_sha256": {
+    "mcphases_posthoc_robustness_checked.py": "f18641bef308681d1eab40ce239fec5e4380737074bdaf696c125be04dcb6989",
+    "mcphases_frozen_analysis.py": "ad8f7bd2962688219842d34a3dc35994dc29434f2164a3ff15bd17b634a0bfb7"
+  },
+  "versions": {
+    "duckdb": "1.5.6",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.9.1"
+  },
+  "python": "3.12.3",
+  "seed": 20261008,
+  "bootstrap_draws": 10000,
+  "CI_level": 0.95,
+  "expected_final_fits": 20,
+  "hyperparameter_searches": 0,
+  "original_results_modified": false,
+  "primary_eligibility_changed": false,
+  "participant_level_exports": false,
+  "predictions_or_models_exported": false,
+  "bootstrap_refits_models": false,
+  "R2_used_for_model_development": false,
+  "original_primary_decision_replaced": false,
+  "reproduction_rtol": 2e-07,
+  "reproduction_atol": 2e-08,
+  "final_fits_completed": 20,
+  "paired_comparisons": 56,
+  "interpretation": "Descriptive paired test-participant intervals, conditional on already selected pipelines; not training/selection uncertainty or independent confirmation."
+}

@@ -1,8 +1,8 @@
-# Longitudinal Generalization of Wearable-Based Menstrual Hormone Estimation Across a Two-Year Interval
+# Longitudinal Evaluation of Wearable-Based Menstrual Hormone Estimation Across a Two-Year Interval
 
 Analysis code and aggregate results accompanying the revised manuscript.
 
-Manuscript authors: **Negin MELEK** and **Mesut MELEK**, Gümüşhane University, Türkiye.
+Manuscript authors: **Negin MELEK**, **Mesut MELEK** and **Mehmet Güvercin**, Gümüşhane University, Türkiye.
 
 ## Study and interpretation
 
@@ -42,10 +42,30 @@ Important result files include:
 - Robustness `11_compact_comparison.csv`: baseline, original Ridge, and all three alternative regressors for both experiments and targets.
 - Sensitivity `05_R1_completed_core_reference.csv` and `06_R1_core_baseline_point_comparisons.csv`: original selected Round 1 grouped OOF scores and fold-training comparator point differences.
 - Sensitivity `14_R2_HR_only_comparisons.csv`: paired descriptive HR-only comparisons with median and log-intercept controls.
-- Sensitivity `15_R2_core_vs_HR_only_point_changes.csv`: matched-observation point differences against original Ridge; paired intervals are unavailable.
+- Sensitivity `15_R2_core_vs_HR_only_point_changes.csv`: matched-observation point differences against original Ridge; the paired intervals are now available in the separate replay below.
 - Sensitivity `16_R2_compact_comparison.csv`: both experiments, both targets, and all four relevant original/new specifications.
 
-Round 1 OOF scores also selected hyperparameters; they are development diagnostics, not nested or unbiased estimates of internal performance. New intervals are descriptive 95% participant bootstrap intervals conditional on fitted pipelines. Original Ridge-versus-intercept paired intervals are retained, but paired Ridge-versus-alternative-regressor and Ridge-versus-HR-only intervals cannot be reconstructed from the saved aggregates. Marginal performance intervals must not be subtracted to manufacture paired differences.
+Round 1 out-of-fold scores guided hyperparameter selection. They describe model development and do not provide independent validation.
+
+## Supplementary Code S1 — 26 December 2026
+
+The [fixed-setting replay](paired_replay/) refitted 20 previously selected Round 1 models without retuning. All [112 checks against archived errors](paired_replay/06_reproduction_checks.csv) passed. The replay used the same 20 Round 2 participants and 1,677 days per target to calculate [56 paired MAE comparisons](paired_replay/08_paired_model_comparisons_descriptive95.csv). A positive difference favors the candidate.
+
+The descriptive 95% intervals use 10,000 paired participant resamples with models held fixed. They exclude training and model-selection uncertainty and are unadjusted for multiple comparisons. The original 97.5% intervals and unmet joint primary criterion remain unchanged. Files 09 and 10 summarize participant errors and prediction variability. The replay did not recover Round 1 out-of-fold predictions.
+
+Run these checks from the repository root. The figure script requires Matplotlib and writes its outputs to a separate directory.
+
+```bash
+python paired_replay/mcphases_paired_replay.py --self-test
+mkdir -p plots
+python paired_replay/reporting/build_figure3.py --metrics paired_replay/07_reproduced_metrics_descriptive95.csv --output plots/figure3.pdf
+```
+
+Only an authorized local copy of mcPHASES v1.0.0 is suitable for the full replay. See the [recorded environment](paired_replay/run_manifest.json). Preserve file bytes when downloading because the replay verifies source and configuration checksums.
+
+```bash
+python paired_replay/mcphases_paired_replay.py --data "/path/to/mcphases" --memory 4GB --run-fixed-replay
+```
 
 ## Aggregate reporting correction (9 December 2026)
 

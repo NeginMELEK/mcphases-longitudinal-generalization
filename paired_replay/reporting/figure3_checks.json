@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "plotted_points": 28,
+  "source_metric": "PB_MAE",
+  "CI_level": 0.95,
+  "source_sha256": "b29aee30a8a7f3fc4fbf282db9650e3ddfdf1d301c2372bb7fd1e63def984e69",
+  "all_point_and_interval_coordinates_checked": true,
+  "uncertainty_recalculated": false,
+  "new_model_fits": 0,
+  "participant_data_accessed": false,
+  "original_primary_intervals_changed": false
+}

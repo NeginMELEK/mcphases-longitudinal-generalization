@@ -1,0 +1,7 @@
+table,unchanged
+hormones_and_selfreport,True
+heart_rate,True
+steps,True
+reference_mcphases_posthoc_robustness_checked.py,True
+reference_mcphases_frozen_analysis.py,True
+replay_specification,True
