@@ -1,5 +1,22 @@
 # Longitudinal Evaluation of Wearable-Based Menstrual Hormone Estimation Across a Two-Year Interval
 
+## Trace a reported result
+
+[Original Ridge code](mcphases_frozen_analysis.py) · [Robustness analyses](mcphases_posthoc_robustness_checked.py) · [Heart-rate-only analysis](mcphases_revision_sensitivity.py) · [Paired comparison code](paired_replay/mcphases_paired_replay.py) · [Saved errors](paired_replay/07_reproduced_metrics_descriptive95.csv) · [Paired differences](paired_replay/08_paired_model_comparisons_descriptive95.csv)
+
+**Quick check.** From a checkout of this repository, run `python scripts/check_revision.py` (Python 3.10+, standard library only). The [checker](scripts/check_revision.py) reads source fingerprints and saved summaries. It does not open study records, train a model, recalculate bootstrap intervals or modify files. Use the original line endings: a checkout that converts LF to CRLF changes the SHA-256 fingerprints.
+
+| Question | Where to look | What to check |
+| --- | --- | --- |
+| Who entered the analysis? | [Eligibility](paired_replay/01_eligibility_counts.csv) and [cleaning](paired_replay/02_cleaning_aggregates.csv) | The temporal and independent designs have different training cohorts but the same 2024 test participants. |
+| What was the original primary result? | [Original comparisons](results/frozen_analysis_20261008_192018/06_confirmatory_baseline_comparisons.csv) and [joint decision](results/frozen_analysis_20261008_192018/06_confirmatory_decision.json) | Retain the original joint criterion. Later comparisons are not new primary tests. |
+| What was the error for a fixed value, heart rate alone, or heart rate plus steps? | [Metrics](paired_replay/07_reproduced_metrics_descriptive95.csv) | Filter by `experiment`, `target`, `estimator` and `metric=PB_MAE`. This averages each person's error first. |
+| Did adding heart rate and steps reduce error relative to the log-scale intercept? | [Paired comparisons](paired_replay/08_paired_model_comparisons_descriptive95.csv) | `reference=intercept_only_log`, `candidate=ridge_core`. Positive means lower model MAE. Use the paired interval, not the difference of marginal limits. |
+| How much did errors vary across participants and predictions vary within participants? | [MAE distribution](paired_replay/09_participant_MAE_distribution_summaries.csv) and [within-person variation](paired_replay/10_prediction_variation_summaries.csv) | Summaries only. These files cannot recover individual daily predictions or establish surge timing. |
+| How do we check an archived estimate? | [Reproduction checks](paired_replay/06_reproduction_checks.csv) and [run record](paired_replay/run_manifest.json) | The checker verifies the saved comparisons and the direction of each paired error difference. It does not independently validate the models. |
+
+**Version policy.** Cite the exact Git commit associated with the analysis, not a moving branch. Keep original outputs unchanged. For a revised analysis record the input release, cohort, comparator, script, settings and the old and new result. A text-only change does not require refitting. Figure numbering in historical plotting scripts belongs to the corresponding release; match the result by estimator and metric, not by number alone.
+
 Analysis code and aggregate results accompanying the revised manuscript.
 
 Manuscript authors: **Negin MELEK**, **Mesut MELEK** and **Mehmet Güvercin**, Gümüşhane University, Türkiye.
